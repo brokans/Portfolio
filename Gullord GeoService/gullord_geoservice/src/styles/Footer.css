@@ -1,11 +1,11 @@
 .site-footer {
   background: #f5f2e9;
-  color: #fff;
+  color: var(--brand-navy);
 }
 
 .footer-main {
   padding: 76px 24px;
-  background: #1d3c30;
+  background: var(--brand-teal);
 }
 
 .footer-main-layout {
@@ -23,7 +23,7 @@
 .footer-eyebrow,
 .footer-label {
   margin: 0 0 16px;
-  color: #e7a27e;
+  color: var(--brand-navy);
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.15em;
@@ -33,7 +33,7 @@
 
 .footer-cta h2 {
   margin: 0;
-  color: #fff;
+  color: var(--brand-navy);
   font-size: clamp(2rem, 3.3vw, 2.8rem);
   letter-spacing: -0.035em;
   line-height: 1.12;
@@ -42,7 +42,7 @@
 .footer-intro {
   max-width: 650px;
   margin: 18px 0 24px;
-  color: rgb(255 255 255 / 82%);
+  color: rgb(10 25 43 / 84%);
   font-size: 1rem;
   line-height: 1.65;
 }
@@ -55,7 +55,7 @@
   gap: 12px;
   padding: 12px 18px;
   background: #e7a27e;
-  color: #1b3027;
+  color: var(--brand-navy);
   font-size: 0.9rem;
   font-weight: 650;
   text-decoration: none;
@@ -65,7 +65,7 @@
 .footer-cta-button:hover,
 .footer-cta-button:focus-visible {
   background: #f0b18e;
-  color: #1b3027;
+  color: var(--brand-navy);
   text-decoration: none;
 }
 
@@ -79,15 +79,15 @@
 
 .footer-contact-group > a,
 .footer-contact-person a {
-  color: #fff;
+  color: var(--brand-navy);
   line-height: 1.6;
-  text-decoration-color: rgb(255 255 255 / 50%);
+  text-decoration-color: rgb(10 25 43 / 50%);
   text-underline-offset: 3px;
 }
 
 .footer-contact-group > a:hover,
 .footer-contact-person a:hover {
-  color: #f0b18e;
+  color: var(--brand-navy);
 }
 
 .footer-contact-group .footer-label {
@@ -98,7 +98,7 @@
   display: grid;
   gap: 2px;
   margin: 0 0 10px;
-  color: rgb(255 255 255 / 78%);
+  color: rgb(10 25 43 / 84%);
   line-height: 1.5;
 }
 

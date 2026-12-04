@@ -126,7 +126,7 @@
 .home-button-secondary:hover,
 .home-button-secondary:focus-visible {
   background: #fff;
-  color: var(--home-green);
+  color: var(--brand-teal);
 }
 
 .home-button:focus-visible,
@@ -154,10 +154,9 @@
 }
 
 .home-section-heading h2,
-.home-about h2,
-.home-contact h2 {
+.home-about h2 {
   margin: 0;
-  color: var(--home-green);
+  color: var(--brand-teal);
   font-size: clamp(1.9rem, 3.2vw, 2.8rem);
   font-weight: 700;
   letter-spacing: -0.035em;
@@ -206,7 +205,7 @@
 .home-service-card h3,
 .home-process-step h3 {
   margin: 0 0 12px;
-  color: var(--home-green);
+  color: var(--brand-teal);
   font-size: 1.35rem;
   font-weight: 700;
   line-height: 1.2;
@@ -294,48 +293,6 @@
   line-height: 1.75;
 }
 
-.home-contact {
-  padding: 66px 0;
-  background: var(--home-green);
-  color: white;
-}
-
-.home-contact-layout {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
-}
-
-.home-contact .home-eyebrow {
-  color: #e7a27e;
-}
-
-.home-contact h2 {
-  max-width: 650px;
-  color: white;
-}
-
-.home-contact-layout > div > p:last-child {
-  max-width: 610px;
-  margin: 16px 0 0;
-  color: rgb(255 255 255 / 82%);
-  line-height: 1.6;
-}
-
-.home-button-contact {
-  flex: 0 0 auto;
-  border-color: #e7a27e;
-  background: #e7a27e;
-  color: #1b3027;
-}
-
-.home-button-contact:hover,
-.home-button-contact:focus-visible {
-  background: #f0b18e;
-  color: #1b3027;
-}
-
 @media (max-width: 850px) {
   .home-hero {
     min-height: 78vh;
@@ -421,13 +378,4 @@
     padding-left: 18px;
   }
 
-  .home-contact {
-    padding: 56px 0;
-  }
-
-  .home-contact-layout {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 24px;
-  }
 }

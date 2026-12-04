@@ -86,18 +86,6 @@ function HomePage() {
           </div>
         </section>
 
-        <section className="home-contact" aria-labelledby="home-contact-title">
-          <div className="home-shell home-contact-layout">
-            <div>
-              <p className="home-eyebrow">{t("home.contactEyebrow")}</p>
-              <h2 id="home-contact-title">{t("home.contactTitle")}</h2>
-              <p>{t("home.contactIntro")}</p>
-            </div>
-            <Link className="home-button home-button-contact" to="/contacts">
-              {t("home.contactCta")}
-            </Link>
-          </div>
-        </section>
       </main>
       <Footer />
     </div>

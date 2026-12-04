@@ -55,7 +55,7 @@
   position: relative;
   display: flex;
   align-items: center;
-  color: var(--nav-green);
+  color: var(--brand-teal);
   text-decoration: none;
 }
 
@@ -145,7 +145,7 @@
   padding: 8px 10px;
   border: 0;
   background: transparent;
-  color: var(--nav-green);
+  color: var(--brand-teal);
   font-size: 15px;
   text-align: left;
   cursor: pointer;

@@ -36,6 +36,9 @@ test("defaults to Norwegian and switches the site copy to Swedish", async () => 
       name: "En tydelig plan fra første samtale",
     }),
   ).toBeInTheDocument();
+  expect(
+    screen.getAllByRole("heading", { name: "La oss snakke om tomten din" }),
+  ).toHaveLength(1);
   expect(screen.getByRole("link", { name: "Se våre tjenester" })).toHaveAttribute(
     "href",
     "/services",
@@ -77,6 +80,19 @@ test("defaults to Norwegian and switches the site copy to Swedish", async () => 
     "/contacts",
   );
   expect(document.documentElement.lang).toBe("sv");
+});
+
+test("renders exactly one footer on every page", () => {
+  for (const route of ["/", "/services", "/contacts", "/about"]) {
+    const { unmount } = render(
+      <MemoryRouter initialEntries={[route]}>
+        <App />
+      </MemoryRouter>,
+    );
+
+    expect(screen.getAllByRole("contentinfo")).toHaveLength(1);
+    unmount();
+  }
 });
 
 test("shows all six updated services on the homepage and services page", () => {
