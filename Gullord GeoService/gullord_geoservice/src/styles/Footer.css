@@ -1,16 +1,155 @@
-.footer-brand {
-  display: flex;
+.site-footer {
+  background: #f5f2e9;
+  color: #fff;
+}
+
+.footer-main {
+  padding: 76px 24px;
+  background: #1d3c30;
+}
+
+.footer-main-layout {
+  display: grid;
+  width: min(1200px, 100%);
+  grid-template-columns: minmax(0, 1.5fr) minmax(260px, 0.6fr);
+  gap: clamp(48px, 9vw, 130px);
+  margin: auto;
+}
+
+.footer-cta {
+  max-width: 720px;
+}
+
+.footer-eyebrow,
+.footer-label {
+  margin: 0 0 16px;
+  color: #e7a27e;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.footer-cta h2 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(2rem, 3.3vw, 2.8rem);
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+}
+
+.footer-intro {
+  max-width: 650px;
+  margin: 18px 0 24px;
+  color: rgb(255 255 255 / 82%);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.footer-cta-button {
+  display: inline-flex;
+  min-height: 46px;
   align-items: center;
   justify-content: center;
+  gap: 12px;
+  padding: 12px 18px;
+  background: #e7a27e;
+  color: #1b3027;
+  font-size: 0.9rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-color 160ms ease;
 }
 
-.footer-logo {
+.footer-cta-button:hover,
+.footer-cta-button:focus-visible {
+  background: #f0b18e;
+  color: #1b3027;
+  text-decoration: none;
+}
+
+.footer-contact-info {
+  display: grid;
+  align-content: center;
+  gap: 26px;
+  margin: 0;
+  font-style: normal;
+}
+
+.footer-contact-group > a,
+.footer-contact-person a {
+  color: #fff;
+  line-height: 1.6;
+  text-decoration-color: rgb(255 255 255 / 50%);
+  text-underline-offset: 3px;
+}
+
+.footer-contact-group > a:hover,
+.footer-contact-person a:hover {
+  color: #f0b18e;
+}
+
+.footer-contact-group .footer-label {
+  margin-bottom: 8px;
+}
+
+.footer-contact-person {
+  display: grid;
+  gap: 2px;
+  margin: 0 0 10px;
+  color: rgb(255 255 255 / 78%);
+  line-height: 1.5;
+}
+
+.footer-contact-person:last-child {
+  margin-bottom: 0;
+}
+
+.footer-address-line {
   display: block;
-  width: 180px;
-  max-width: 100%;
-  height: auto;
 }
 
-.footer-contact-info p {
-  overflow-wrap: anywhere;
+.footer-bottom {
+  display: flex;
+  width: min(1200px, 100%);
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: auto;
+  padding: 18px 24px;
+  color: #626963;
+  font-size: 0.84rem;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .footer-main {
+    padding: 56px 20px;
+  }
+
+  .footer-main-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .footer-contact-info {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 20px;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 18px 20px;
+  }
+}
+
+@media (max-width: 420px) {
+  .footer-contact-info {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }

@@ -8,127 +8,68 @@ function Footer() {
   const { t } = useTranslation();
 
   return (
-    <div>
-      <footer
-        className="text-center text-lg-start bg-light pt-1"
-        data-bs-theme="light"
-      >
-        <section>
-          <div className="container text-center text-md-start mt-5">
-            <div className="row mt-3">
-              <div className="col-md-3 col-lg-3 col-xl-3 mx-auto mb-4 footer-brand">
-                <Link to="/">
-                  <img
-                    className="footer-logo"
-                    src="/images/gullord-geoservice-logo.png"
-                    alt="Gullord GeoService"
-                  />
-                </Link>
-              </div>
-              <div className="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
-                <h6 className="text-uppercase fw-bold mb-4">
-                  {t("footer.contactsTitle")}
-                </h6>
-                <p>
-                  <a
-                    href="https://www.linkedin.com/in/mario-brokans-904461175/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-reset"
-                  >
-                    LinkedIn
-                  </a>
-                </p>
-                <p>
-                  <a
-                    href="https://github.com/brokans?tab=repositories"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-reset"
-                  >
-                    GitHub
-                  </a>
-                </p>
-              </div>
-
-              <div className="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
-                <h6 className="text-uppercase fw-bold mb-4">
-                  {t("footer.serviceLinksTitle")}
-                </h6>
-                <p>
-                  <a
-                    href="https://development.ee/javascript-react-nullist-front-end-spetsialistiks-intensiivope/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-reset"
-                  >
-                    Aurora Development
-                  </a>
-                </p>
-                <p>
-                  <a
-                    href="https://www.coursera.org/specializations/python-3-programming#courses"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-reset"
-                  >
-                    Coursera
-                  </a>
-                </p>
-                <p>
-                  <a
-                    href="https://www.udemy.com/course/modern-interior-blender/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-reset"
-                  >
-                    Udemy
-                  </a>
-                </p>
-              </div>
-
-              <div className="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4 footer-contact-info">
-                <h6 className="text-uppercase fw-bold mb-4">
-                  {t("footer.contactTitle")}
-                </h6>
-                <p>{contactDetails.companyName}</p>
-                <p>
-                  <strong>{t("contacts.address")}:</strong>
-                  <br />
-                  <a
-                    href={contactDetails.mapUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-reset"
-                  >
-                    {contactDetails.address.map((line, index) => (
-                      <React.Fragment key={line}>
-                        {index > 0 && <br />}
-                        {line}
-                      </React.Fragment>
-                    ))}
-                  </a>
-                </p>
-                <p>
-                  <strong>{t("contacts.registrationNumber")}:</strong>{" "}
-                  {contactDetails.registrationNumber}
-                </p>
-                {contactDetails.people.map(({ name, phone, phoneLink }) => (
-                  <p key={name}>
-                    {name}: <a className="text-reset" href={phoneLink}>{phone}</a>
-                  </p>
-                ))}
-              </div>
-            </div>
+    <footer className="site-footer">
+      <section className="footer-main" aria-labelledby="footer-title">
+        <div className="footer-main-layout">
+          <div className="footer-cta">
+            <p className="footer-eyebrow">{t("home.contactEyebrow")}</p>
+            <h2 id="footer-title">{t("home.contactTitle")}</h2>
+            <p className="footer-intro">{t("home.contactIntro")}</p>
+            <Link className="footer-cta-button" to="/contacts">
+              {t("home.contactCta")}
+              <span aria-hidden="true">↗</span>
+            </Link>
           </div>
-        </section>
 
-        <div className="text-center p-4">
-          {t("footer.copyright", { year: new Date().getFullYear() })} <br />
-          {t("footer.trademarks")}
+          <address className="footer-contact-info">
+            <div className="footer-contact-group">
+              <p className="footer-label">{t("contacts.phone")}</p>
+              {contactDetails.people.map(({ name, phone, phoneLink }) => (
+                <p className="footer-contact-person" key={name}>
+                  <span>{name}</span>
+                  <a href={phoneLink}>{phone}</a>
+                </p>
+              ))}
+            </div>
+            {contactDetails.emailAddress && (
+              <div className="footer-contact-group">
+                <p className="footer-label">{t("contacts.email")}</p>
+                <a href={`mailto:${contactDetails.emailAddress}`}>
+                  {contactDetails.emailAddress}
+                </a>
+              </div>
+            )}
+            <div className="footer-contact-group">
+              <p className="footer-label">{t("contacts.address")}</p>
+              <a
+                href={contactDetails.mapUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {contactDetails.address.map((line) => (
+                  <span className="footer-address-line" key={line}>
+                    {line}
+                  </span>
+                ))}
+              </a>
+            </div>
+          </address>
         </div>
-      </footer>
-    </div>
+      </section>
+
+      <div className="footer-bottom">
+        <p>
+          {t("footer.copyright", {
+            year: new Date().getFullYear(),
+            companyName: contactDetails.companyName,
+          })}
+        </p>
+        <p>
+          {t("contacts.registrationNumber")}:{" "}
+          {contactDetails.registrationNumber}
+        </p>
+      </div>
+    </footer>
   );
 }
 

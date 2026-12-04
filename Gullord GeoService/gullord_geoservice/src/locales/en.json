@@ -239,10 +239,6 @@
     ]
   },
   "footer": {
-    "contactsTitle": "Links",
-    "serviceLinksTitle": "Useful links",
-    "contactTitle": "Contact",
-    "copyright": "© {{year}} All rights reserved.",
-    "trademarks": "All trademarks are the property of their respective owners."
+    "copyright": "© {{year}} {{companyName}}"
   }
 }

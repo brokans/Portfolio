@@ -41,7 +41,7 @@ test("defaults to Norwegian and switches the site copy to Swedish", async () => 
     "/services",
   );
   const logos = screen.getAllByRole("img", { name: "Gullord GeoService" });
-  expect(logos).toHaveLength(2);
+  expect(logos).toHaveLength(1);
   logos.forEach((logo) => {
     expect(logo).toHaveAttribute(
       "src",
@@ -49,7 +49,7 @@ test("defaults to Norwegian and switches the site copy to Swedish", async () => 
     );
   });
   expect(screen.getByRole("contentinfo")).toHaveTextContent(
-    `© ${new Date().getFullYear()} Alle rettigheter forbeholdt.`,
+    `© ${new Date().getFullYear()} Gullord GeoService`,
   );
   expect(languageButton).toHaveTextContent("🇳🇴");
   expect(document.documentElement.lang).toBe("nb");
@@ -216,7 +216,11 @@ test("shows company contact details on the contacts page and in the footer", () 
   fireEvent.click(container.querySelector(".nav-contact"));
 
   expect(screen.getByRole("heading", { name: "Kontakt oss" })).toBeInTheDocument();
-  expect(screen.getAllByText("915934382")).toHaveLength(2);
+  expect(container.querySelector(".contact-info")).toHaveTextContent(
+    "915934382",
+  );
+  const footer = screen.getByRole("contentinfo");
+  expect(footer).toHaveTextContent("Organisasjonsnummer: 915934382");
   const addressLinks = screen.getAllByRole("link", { name: /Storgata 117/ });
   expect(addressLinks).toHaveLength(2);
   addressLinks.forEach((link) =>
@@ -237,6 +241,13 @@ test("shows company contact details on the contacts page and in the footer", () 
   screen
     .getAllByRole("link", { name: "+47 908 60 841" })
     .forEach((link) => expect(link).toHaveAttribute("href", "tel:+4790860841"));
+  expect(footer).toHaveTextContent("Rita Gullord");
+  expect(footer).toHaveTextContent("Tor Ivar Gullord");
+  expect(footer).not.toHaveTextContent("LinkedIn");
+  expect(footer).not.toHaveTextContent("Aurora Development");
+  expect(footer.querySelector('a[href="/contacts"]')).toHaveTextContent(
+    "Be om et tilbud",
+  );
 
   fireEvent.change(screen.getByLabelText("Navn"), {
     target: { value: "Ola Nordmann" },

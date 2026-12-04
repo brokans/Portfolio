@@ -239,10 +239,6 @@
     ]
   },
   "footer": {
-    "contactsTitle": "Länkar",
-    "serviceLinksTitle": "Användbara länkar",
-    "contactTitle": "Kontakt",
-    "copyright": "© {{year}} Alla rättigheter förbehållna.",
-    "trademarks": "Alla varumärken tillhör sina respektive ägare."
+    "copyright": "© {{year}} {{companyName}}"
   }
 }

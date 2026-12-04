@@ -239,10 +239,6 @@
     ]
   },
   "footer": {
-    "contactsTitle": "Lenker",
-    "serviceLinksTitle": "Nyttige lenker",
-    "contactTitle": "Kontakt",
-    "copyright": "© {{year}} Alle rettigheter forbeholdt.",
-    "trademarks": "Alle varemerker tilhører sine respektive eiere."
+    "copyright": "© {{year}} {{companyName}}"
   }
 }
