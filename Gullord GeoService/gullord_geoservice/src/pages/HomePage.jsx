@@ -9,15 +9,23 @@ function HomePage() {
 
   return (
     <div className="homepage_container">
-      <div className="main-img-container">
+      <section className="main-img-container home-hero">
         <img
           className="main-img"
           src="/images/IMG-2486.jpg"
           alt=""
         />
-      </div>
+        <div className="home-hero-content">
+          <h1>{t("home.title")}</h1>
+          <p>{t("home.heroIntro")}</p>
+          <Link className="home-hero-cta" to="/services">
+            {t("home.cta")}
+            <span aria-hidden="true">→</span>
+          </Link>
+        </div>
+      </section>
       <div className="home_main">
-        <h1>{t("home.title")}</h1>
+        <h2>{t("home.introTitle")}</h2>
         <div className="home_main_content">
           <div className="home_main_img_container">
             <img
@@ -30,7 +38,7 @@ function HomePage() {
             <p>{t("home.intro")}</p>
           </div>
         </div>
-        <h1>{t("home.servicesTitle")}</h1>
+        <h2>{t("home.servicesTitle")}</h2>
         <div className="services_container_home">
           <div className="services_txt_home">
             <div className="service_home">

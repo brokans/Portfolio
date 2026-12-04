@@ -9,3 +9,15 @@
   text-align: left;
   margin-bottom: 40px;
 }
+
+.contact-info {
+  overflow-wrap: anywhere;
+}
+
+.contact-info > p {
+  margin-bottom: 1.25rem;
+}
+
+.contact-info a {
+  color: inherit;
+}

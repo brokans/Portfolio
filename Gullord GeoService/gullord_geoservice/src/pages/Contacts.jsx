@@ -1,7 +1,9 @@
 import React from "react";
 import { useTranslation } from "react-i18next";
 import Footer from "../components/Footer";
+import contactDetails from "../contactDetails";
 import "../styles/Contacts.css";
+
 function Contacts() {
   const { t } = useTranslation();
 
@@ -17,20 +19,35 @@ function Contacts() {
       <div className="contacts">
         <h1>{t("contacts.title")}</h1>
         <div className="contact-info">
-          <p>
-            <strong>{t("contacts.email").toUpperCase()}:</strong>
-          </p>
-          <p>
-            <a href="mailto:sinuemail@gmail.com">sinuemail@gmail.com</a>
-          </p>
+          <h2>{contactDetails.companyName}</h2>
           <p>
             <strong>{t("contacts.address").toUpperCase()}:</strong>
+            <br />
+            <a
+              href={contactDetails.mapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {contactDetails.address.map((line, index) => (
+                <React.Fragment key={line}>
+                  {index > 0 && <br />}
+                  {line}
+                </React.Fragment>
+              ))}
+            </a>
           </p>
-          <p>1234 Street Name, City, Country</p>
           <p>
-            <strong>{t("contacts.phone").toUpperCase()}:</strong>
+            <strong>{t("contacts.registrationNumber").toUpperCase()}:</strong>{" "}
+            {contactDetails.registrationNumber}
           </p>
-          <p>+372 5555 5555</p>
+          <div>
+            <strong>{t("contacts.phone").toUpperCase()}:</strong>
+            {contactDetails.people.map(({ name, phone, phoneLink }) => (
+              <p key={name}>
+                {name}: <a href={phoneLink}>{phone}</a>
+              </p>
+            ))}
+          </div>
         </div>
       </div>
       <Footer />

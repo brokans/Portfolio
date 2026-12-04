@@ -12,7 +12,10 @@
     "description": "Gullord GeoService provides surveying, planning and landscape construction services."
   },
   "home": {
-    "title": "Land surveying",
+    "title": "From surveying to complete outdoor spaces",
+    "heroIntro": "Surveying, zoning and site plans, map digitization, landscape construction and wastewater systems—all from one experienced partner.",
+    "cta": "Explore our services",
+    "introTitle": "About Gullord GeoService",
     "intro": "We have extensive experience in municipal planning and regulation. We provide high-quality services efficiently, with an emphasis on securing the necessary public approvals.",
     "servicesTitle": "Our services",
     "serviceLinks": {
@@ -80,6 +83,7 @@
     "title": "Contact us",
     "email": "Email",
     "address": "Address",
+    "registrationNumber": "Organization number",
     "phone": "Phone"
   },
   "about": {

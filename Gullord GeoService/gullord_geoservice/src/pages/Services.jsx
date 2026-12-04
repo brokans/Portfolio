@@ -47,7 +47,7 @@ function Services() {
   return (
     <div className="services_container">
       <div className="main-img-container">
-        <img className="main-img" src="/images/IMG-2379.jpg" alt="" />
+        <img className="main-img" src="/images/Norra_road.png" alt="" />
       </div>
       <div className="intro-text">
         <h1>{t("services.title")}</h1>

@@ -1,5 +1,8 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import contactDetails from "../contactDetails";
+import "../styles/Footer.css";
 
 function Footer() {
   const { t } = useTranslation();
@@ -13,6 +16,15 @@ function Footer() {
         <section>
           <div className="container text-center text-md-start mt-5">
             <div className="row mt-3">
+              <div className="col-md-3 col-lg-3 col-xl-3 mx-auto mb-4 footer-brand">
+                <Link to="/">
+                  <img
+                    className="footer-logo"
+                    src="/images/gullord-geoservice-logo.png"
+                    alt="Gullord GeoService"
+                  />
+                </Link>
+              </div>
               <div className="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
                 <h6 className="text-uppercase fw-bold mb-4">
                   {t("footer.contactsTitle")}
@@ -75,16 +87,37 @@ function Footer() {
                 </p>
               </div>
 
-              <div className="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+              <div className="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4 footer-contact-info">
                 <h6 className="text-uppercase fw-bold mb-4">
                   {t("footer.contactTitle")}
                 </h6>
+                <p>{contactDetails.companyName}</p>
                 <p>
-                  mariobrokans@gmail.com
+                  <strong>{t("contacts.address")}:</strong>
+                  <br />
+                  <a
+                    href={contactDetails.mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-reset"
+                  >
+                    {contactDetails.address.map((line, index) => (
+                      <React.Fragment key={line}>
+                        {index > 0 && <br />}
+                        {line}
+                      </React.Fragment>
+                    ))}
+                  </a>
                 </p>
                 <p>
-                  + 372 56 778 527
+                  <strong>{t("contacts.registrationNumber")}:</strong>{" "}
+                  {contactDetails.registrationNumber}
                 </p>
+                {contactDetails.people.map(({ name, phone, phoneLink }) => (
+                  <p key={name}>
+                    {name}: <a className="text-reset" href={phoneLink}>{phone}</a>
+                  </p>
+                ))}
               </div>
             </div>
           </div>

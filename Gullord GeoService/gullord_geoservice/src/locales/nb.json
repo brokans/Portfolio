@@ -12,7 +12,10 @@
     "description": "Gullord GeoService tilbyr oppmåling, reguleringsplanlegging og landskapsarbeid."
   },
   "home": {
-    "title": "Landmåling",
+    "title": "Fra oppmåling til ferdige uteområder",
+    "heroIntro": "Oppmåling, regulerings- og situasjonsplaner, digitalisering av kart, landskapsbygging og avløpsanlegg – samlet hos én erfaren fagpartner.",
+    "cta": "Se våre tjenester",
+    "introTitle": "Om Gullord GeoService",
     "intro": "Vi har bred og lang erfaring med kommunal planlegging og regulering. Vi tilbyr tjenester av høy faglig kvalitet, utført effektivt med vekt på nødvendige offentlige godkjenninger.",
     "servicesTitle": "Våre tjenester",
     "serviceLinks": {
@@ -79,6 +82,7 @@
     "title": "Kontakt oss",
     "email": "E-post",
     "address": "Adresse",
+    "registrationNumber": "Organisasjonsnummer",
     "phone": "Telefon"
   },
   "about": {

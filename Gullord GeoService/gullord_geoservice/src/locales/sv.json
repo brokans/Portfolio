@@ -12,7 +12,10 @@
     "description": "Gullord GeoService erbjuder mätning, planering och landskapsbyggande."
   },
   "home": {
-    "title": "Lantmäteri",
+    "title": "Från mätning till färdiga utemiljöer",
+    "heroIntro": "Mätning, detalj- och situationsplaner, digitalisering av kartor, landskapsbyggande och avloppssystem – samlat hos en erfaren partner.",
+    "cta": "Se våra tjänster",
+    "introTitle": "Om Gullord GeoService",
     "intro": "Vi har lång erfarenhet av kommunal planering och reglering. Vi erbjuder tjänster av hög kvalitet och arbetar effektivt, med fokus på nödvändiga myndighetsgodkännanden.",
     "servicesTitle": "Våra tjänster",
     "serviceLinks": {
@@ -80,6 +83,7 @@
     "title": "Kontakta oss",
     "email": "E-post",
     "address": "Adress",
+    "registrationNumber": "Organisationsnummer",
     "phone": "Telefon"
   },
   "about": {
