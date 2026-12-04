@@ -108,7 +108,9 @@ function Services() {
                     </div>
                   )}
                   <div className="service-when">
-                    <p className="service-label">{t("services.whenToContact")}</p>
+                    <p className="service-label">
+                      {t("services.whenToContact")}
+                    </p>
                     <p>{content.whenToContact}</p>
                   </div>
                   <Link className="service-contact-link" to="/contacts">

@@ -68,34 +68,6 @@ function About() {
           </div>
         </div>
       </section>
-
-      <section className="about-projects" aria-labelledby="about-projects-title">
-        <div className="about-shell">
-          <div className="about-projects-heading">
-            <div>
-              <p className="about-eyebrow">{t("about.projectsEyebrow")}</p>
-              <h2 id="about-projects-title">{t("about.projectsTitle")}</h2>
-            </div>
-            <p>{t("about.projectsIntro")}</p>
-          </div>
-          <div className="about-project-gallery">
-            <figure>
-              <img
-                src="/images/1b180091-fc4a-4214-8e42-b9045d563cd9.jpg"
-                alt={t("about.landscapeImageAlt")}
-              />
-              <figcaption>{t("about.landscapeImageCaption")}</figcaption>
-            </figure>
-            <figure>
-              <img
-                src="/images/641b8853-d902-47f8-ad57-e8b18795b8d7.jpg"
-                alt={t("about.finishedImageAlt")}
-              />
-              <figcaption>{t("about.finishedImageCaption")}</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
       <Footer />
     </div>
   );

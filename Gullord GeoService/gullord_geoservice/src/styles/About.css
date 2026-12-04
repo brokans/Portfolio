@@ -27,7 +27,7 @@
   height: min(62vh, 650px);
   min-height: 390px;
   object-fit: cover;
-  object-position: center 36%;
+  object-position: center 25%;
 }
 
 .about-hero figcaption,

@@ -2,6 +2,19 @@
   overflow: hidden;
 }
 
+.contacts_container > .compact-hero {
+  height: min(62vh, 650px);
+  min-height: 390px;
+  margin-bottom: 44px;
+}
+
+.contacts_container > .compact-hero .main-img {
+  display: block;
+  height: 100%;
+  object-position: center 50%;
+  transform: none;
+}
+
 .contacts {
   display: block;
   width: 60%;
