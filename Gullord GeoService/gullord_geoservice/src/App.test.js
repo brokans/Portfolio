@@ -3,7 +3,7 @@ jest.mock("react-slick", () => ({ children }) => children);
 import React from "react";
 import { fireEvent, render, screen } from "@testing-library/react";
 import "@testing-library/jest-dom";
-import { BrowserRouter } from "react-router-dom";
+import { BrowserRouter, MemoryRouter } from "react-router-dom";
 import App from "./App";
 import i18n from "./i18n";
 
@@ -40,6 +40,10 @@ test("defaults to Norwegian and switches the site copy to Swedish", async () => 
     "href",
     "/services",
   );
+  expect(
+    screen.queryByRole("link", { name: "Prosjekter" }),
+  ).not.toBeInTheDocument();
+  expect(container.querySelector(".nav-contact")).toHaveTextContent("Kontakt");
   const logos = screen.getAllByRole("img", { name: "Gullord GeoService" });
   expect(logos).toHaveLength(1);
   logos.forEach((logo) => {
@@ -98,6 +102,10 @@ test("shows all six updated services on the homepage and services page", () => {
   fireEvent.click(screen.getByRole("link", { name: "Tjenester" }));
 
   expect(container.querySelectorAll(".service")).toHaveLength(6);
+  expect(container.querySelectorAll(".service-media")).toHaveLength(6);
+  expect(container.querySelectorAll(".service-media-placeholder")).toHaveLength(
+    2,
+  );
   expect(screen.getAllByText("Dette gjør vi")).toHaveLength(6);
   expect(
     screen.getByRole("heading", { name: "Geodetisk grunnlagskart" }),
@@ -127,6 +135,9 @@ test("translates the expanded service list into English and Swedish", async () =
       name: "Site Plans and Terrain Profiles",
     }),
   ).toBeInTheDocument();
+  expect(
+    screen.getByRole("link", { name: "Contacts" }),
+  ).toHaveAttribute("href", "/contacts");
   expect(screen.getAllByText("What we do")).toHaveLength(6);
 
   fireEvent.click(
@@ -158,38 +169,76 @@ test("marks the current navigation page as active", () => {
   expect(servicesLink).toHaveClass("active");
 });
 
-test("uses the compact hero treatment on contact, service, and project pages", () => {
+test("redirects old Projects URLs to the services page", async () => {
+  render(
+    <MemoryRouter initialEntries={["/projects"]}>
+      <App />
+    </MemoryRouter>,
+  );
+
+  expect(
+    await screen.findByRole("heading", { name: "Tjenester" }),
+  ).toBeInTheDocument();
+});
+
+test("uses compact heroes on contact and services, and the About page layout", () => {
   const { container } = render(
     <BrowserRouter>
       <App />
     </BrowserRouter>,
   );
 
-  for (const linkName of [
-    "Tjenester",
-    "Prosjekter",
-    "Om oss",
-  ]) {
-    fireEvent.click(screen.getByRole("link", { name: linkName }));
-    expect(container.querySelector(".compact-hero .main-img")).toBeInTheDocument();
-  }
+  fireEvent.click(screen.getByRole("link", { name: "Tjenester" }));
+  expect(container.querySelector(".compact-hero .main-img")).toBeInTheDocument();
+
+  fireEvent.click(screen.getByRole("link", { name: "Om oss" }));
+  expect(container.querySelector(".about-hero-image")).toHaveAttribute(
+    "src",
+    "/images/Norway_work.jpg",
+  );
+  expect(container.querySelectorAll(".about-principles-copy li")).toHaveLength(3);
+  expect(container.querySelectorAll(".about-project-gallery figure")).toHaveLength(
+    2,
+  );
 
   fireEvent.click(container.querySelector(".nav-contact"));
   expect(container.querySelector(".compact-hero .main-img")).toBeInTheDocument();
 });
 
-test("moves project photos into the landscaping service carousel", () => {
-  const { container } = render(
+test("translates the About page content into English and Swedish", async () => {
+  await i18n.changeLanguage("en");
+  render(
     <BrowserRouter>
       <App />
     </BrowserRouter>,
   );
 
-  fireEvent.click(screen.getByRole("link", { name: "Prosjekter" }));
+  fireEvent.click(screen.getByRole("link", { name: "About us" }));
   expect(
-    screen.getByRole("link", { name: "Se landskapsarbeid" }),
-  ).toHaveAttribute("href", "/services?topic=garden-design");
-  expect(container.querySelector(".project img")).not.toBeInTheDocument();
+    screen.getByRole("heading", {
+      name: "One plot. Many connected decisions.",
+    }),
+  ).toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: "How we work" })).toBeInTheDocument();
+
+  fireEvent.click(
+    screen.getByRole("button", { name: /Choose language: English/ }),
+  );
+  fireEvent.click(screen.getByRole("button", { name: "Svenska" }));
+  expect(
+    await screen.findByRole("heading", {
+      name: "En tomt. Många beslut som hänger ihop.",
+    }),
+  ).toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: "Så arbetar vi" })).toBeInTheDocument();
+});
+
+test("shows landscaping photos in the service carousel", () => {
+  const { container } = render(
+    <BrowserRouter>
+      <App />
+    </BrowserRouter>,
+  );
 
   fireEvent.click(screen.getByRole("link", { name: "Tjenester" }));
   expect(

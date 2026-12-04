@@ -80,24 +80,6 @@
   transform: scaleX(1);
 }
 
-.nav-contact {
-  min-height: 42px;
-  justify-content: center;
-  padding: 0 16px;
-  background: var(--nav-rust);
-  color: white;
-}
-
-.nav-bar .nav-contact:hover {
-  background: #87391e;
-  color: white;
-}
-
-.nav-contact::before,
-.nav-contact.active::before {
-  display: none;
-}
-
 .burger-menu {
   display: none;
   cursor: pointer;
@@ -225,12 +207,6 @@
     top: 3px;
     right: auto;
     width: 26px;
-  }
-
-  .nav-contact {
-    min-height: 44px;
-    margin: 10px 0 4px;
-    padding: 0 16px;
   }
 
   .language-switcher {

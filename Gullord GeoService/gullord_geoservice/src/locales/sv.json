@@ -1,7 +1,6 @@
 {
   "nav": {
     "services": "Tjänster",
-    "projects": "Projekt",
     "contacts": "Kontakt",
     "requestQuote": "Be om en offert",
     "about": "Om oss",
@@ -54,6 +53,7 @@
     "title": "Tjänster",
     "previousImage": "Föregående bild",
     "nextImage": "Nästa bild",
+    "imageLabel": "Bild",
     "whatWeDo": "Det här gör vi",
     "whenToContact": "När ska du kontakta oss?",
     "outcome": "Leverans",
@@ -211,11 +211,6 @@
       }
     }
   },
-  "projects": {
-    "title": "Projekt",
-    "galleryIntro": "Bilder från våra anläggningsarbeten finns nu under tjänsten Anläggning av utemiljöer.",
-    "galleryLink": "Se anläggning av utemiljöer"
-  },
   "contacts": {
     "title": "Kontakta oss",
     "email": "E-post",
@@ -231,12 +226,41 @@
     "emailNotConfigured": "Mottagarens e-postadress är inte konfigurerad ännu. Kontakta oss gärna per telefon så länge."
   },
   "about": {
-    "title": "Om oss",
-    "paragraphs": [
-      "Välkommen till Gullord GeoService. Vi erbjuder noggranna och tillförlitliga tjänster inom mätning och planering, anpassade efter varje projekts behov. Med lång erfarenhet hjälper vi våra kunder att fatta välgrundade beslut utifrån exakta mätningar och tydlig dokumentation.",
-      "Vi arbetar med fastighetsmätning, topografisk kartläggning och utsättning för byggprojekt. Modern teknik och etablerade arbetsmetoder bidrar till kvaliteten i våra leveranser.",
-      "Kontakta oss gärna för att prata om ditt projekt. Vi ser fram emot att höra från dig."
-    ]
+    "heroAlt": "Lantmätare i arbete i det norska landskapet",
+    "heroCaption": "Från fastighet till färdig lösning.",
+    "approachEyebrow": "01 / Vårt arbetssätt",
+    "approachTitle": "En tomt. Många beslut som hänger ihop.",
+    "approachHeading": "En bra lösning slutar inte vid ritningens kant.",
+    "approachParagraphs": [
+      "Mätning, markanvändning, avloppssystem och anläggning av utemiljöer påverkar varandra. Därför ser vi också till vad som händer före och efter varje del av arbetet.",
+      "Gullord GeoService erbjuder mätning, planering av markanvändning, digitalisering av kartor, situationsplaner och terrängprofiler, anläggning av utemiljöer och avloppslösningar.",
+      "Du kan anlita oss för en enskild uppgift eller flera sammanhängande steg. Vi utgår från dina mål och det underlag som redan finns."
+    ],
+    "principlesEyebrow": "02 / Så arbetar vi",
+    "principlesTitle": "Så arbetar vi",
+    "principlesImageAlt": "Mätutrustning på en fastighet",
+    "principlesImageCaption": "Noggranna grunddata knyter planen till terrängen.",
+    "principles": [
+      {
+        "title": "Noggrannhet att lita på",
+        "description": "Vi utgår från tillgängliga uppgifter och kontrollerar det som behövs på plats. Ett tydligt underlag hjälper dig att fatta välgrundade beslut."
+      },
+      {
+        "title": "Tydlig kommunikation",
+        "description": "Vi kommer överens om omfattning, förväntat resultat och nästa steg. Vi förklarar tekniska val på ett begripligt sätt."
+      },
+      {
+        "title": "En lösning som passar platsen",
+        "description": "Vi tar hänsyn till fastighetens förutsättningar, hur den ska användas och närliggande arbeten. Plan och utförande ska fungera som en helhet."
+      }
+    ],
+    "projectsEyebrow": "03 / Från plan till utförande",
+    "projectsTitle": "Från plan till terräng",
+    "projectsIntro": "Teknisk noggrannhet och praktiskt arbete möts på samma fastighet.",
+    "landscapeImageAlt": "Anlagd trädgård vid ett hus",
+    "landscapeImageCaption": "Förberedelse av marken och anläggningsarbete.",
+    "finishedImageAlt": "Färdig trädgård och utemiljö",
+    "finishedImageCaption": "En utemiljö som fungerar som en helhet."
   },
   "footer": {
     "copyright": "© {{year}} {{companyName}}"

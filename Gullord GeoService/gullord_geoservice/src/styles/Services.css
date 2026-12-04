@@ -5,6 +5,19 @@
   color: #26342d;
 }
 
+.services_container > .compact-hero {
+  height: min(62vh, 650px);
+  min-height: 390px;
+  margin-bottom: 44px;
+}
+
+.services_container > .compact-hero .main-img {
+  display: block;
+  height: 100%;
+  object-position: center 36%;
+  transform: none;
+}
+
 .intro-text {
   width: min(1200px, calc(100% - 48px));
   margin: auto;
@@ -105,21 +118,25 @@
 }
 
 .service-media {
+  position: relative;
   width: 100%;
-  margin-top: 28px;
+  height: 230px;
+  margin-top: 24px;
   overflow: hidden;
+  background: #f5f2e9;
 }
 
 .service-media > img,
 .service-carousel .slick-slide img {
   display: block;
   width: 100%;
-  height: 190px;
+  height: 230px;
   object-fit: cover;
 }
 
 .service-carousel {
   overflow: visible;
+  background: transparent;
 }
 
 .service-carousel .slick-slide > div {
@@ -139,6 +156,22 @@
 .service-carousel .slick-prev::before,
 .service-carousel .slick-next::before {
   color: #1d3c30;
+}
+
+.service-media-placeholder {
+  display: flex;
+  align-items: flex-start;
+  border: 1px solid rgb(29 60 48 / 16%);
+}
+
+.service-media-placeholder-label {
+  margin: 14px;
+  color: #a64624;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  line-height: 1.5;
+  text-transform: uppercase;
 }
 
 .service-details {
@@ -215,6 +248,11 @@
 }
 
 @media (max-width: 600px) {
+  .services_container > .compact-hero {
+    height: 48vh;
+    min-height: 320px;
+  }
+
   .intro-text {
     width: calc(100% - 36px);
     padding: 34px 0 26px;
@@ -231,6 +269,10 @@
 
   .service-media > img,
   .service-carousel .slick-slide img {
-    height: 180px;
+    height: 190px;
+  }
+
+  .service-media {
+    height: 190px;
   }
 }

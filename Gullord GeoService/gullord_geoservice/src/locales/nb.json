@@ -1,7 +1,6 @@
 {
   "nav": {
     "services": "Tjenester",
-    "projects": "Prosjekter",
     "contacts": "Kontakt",
     "requestQuote": "Be om et tilbud",
     "about": "Om oss",
@@ -54,6 +53,7 @@
     "title": "Tjenester",
     "previousImage": "Forrige bilde",
     "nextImage": "Neste bilde",
+    "imageLabel": "Bilde",
     "whatWeDo": "Dette gjør vi",
     "whenToContact": "Når bør du kontakte oss?",
     "outcome": "Leveranse",
@@ -211,11 +211,6 @@
       }
     }
   },
-  "projects": {
-    "title": "Prosjekter",
-    "galleryIntro": "Bilder fra landskapsarbeidene våre vises nå under tjenesten Landskapsarbeid.",
-    "galleryLink": "Se landskapsarbeid"
-  },
   "contacts": {
     "title": "Kontakt oss",
     "email": "E-post",
@@ -231,12 +226,41 @@
     "emailNotConfigured": "Mottakerens e-postadresse er ikke lagt inn ennå. Ta gjerne kontakt på telefon i mellomtiden."
   },
   "about": {
-    "title": "Om oss",
-    "paragraphs": [
-      "Velkommen til Gullord GeoService. Vi tilbyr nøyaktige og pålitelige tjenester innen oppmåling og planlegging, tilpasset behovene i hvert prosjekt. Med lang erfaring hjelper vi kundene våre med å ta gode beslutninger på grunnlag av presise målinger og grundig dokumentasjon.",
-      "Vi arbeider med eiendomsoppmåling, topografisk kartlegging og utstikking for byggeprosjekter. Moderne teknologi og etablerte arbeidsmetoder bidrar til kvalitet i leveransene våre.",
-      "Ta gjerne kontakt for en prat om prosjektet ditt. Vi ser frem til å høre fra deg."
-    ]
+    "heroAlt": "Landmåler i arbeid i norsk landskap",
+    "heroCaption": "Fra tomt til ferdig løsning.",
+    "approachEyebrow": "01 / Vår tilnærming",
+    "approachTitle": "Én tomt. Mange sammenhengende beslutninger.",
+    "approachHeading": "En god løsning slutter ikke ved tegningens kant.",
+    "approachParagraphs": [
+      "Oppmåling, arealbruk, avløpssystemer og uteanlegg påvirker hverandre. Derfor ser vi også på hva som skjer før og etter den enkelte delen av arbeidet.",
+      "Gullord GeoService tilbyr oppmåling, arealplanlegging, digitalisering av kart, situasjonsplaner og terrengprofiler, uteanlegg og løsninger for avløp.",
+      "Du kan engasjere oss for én konkret oppgave eller flere sammenhengende faser. Vi tar utgangspunkt i målet ditt og tilgjengelig grunnlagsmateriale."
+    ],
+    "principlesEyebrow": "02 / Slik arbeider vi",
+    "principlesTitle": "Slik arbeider vi",
+    "principlesImageAlt": "Måleutstyr på en eiendom",
+    "principlesImageCaption": "Nøyaktige grunnlagsdata knytter planen til terrenget.",
+    "principles": [
+      {
+        "title": "Nøyaktighet du kan stole på",
+        "description": "Vi tar utgangspunkt i tilgjengelige data og undersøker det som trengs på stedet. Et tydelig grunnlag gjør det enklere å ta gode beslutninger."
+      },
+      {
+        "title": "Tydelig kommunikasjon",
+        "description": "Vi avklarer omfang, forventet resultat og neste steg. Vi forklarer tekniske valg på en forståelig måte."
+      },
+      {
+        "title": "En løsning som passer stedet",
+        "description": "Vi tar hensyn til tomtens særpreg, hvordan den skal brukes og tilknyttede arbeider. Planen og utførelsen skal fungere som en helhet."
+      }
+    ],
+    "projectsEyebrow": "03 / Fra plan til utførelse",
+    "projectsTitle": "Fra plan til terreng",
+    "projectsIntro": "Teknisk nøyaktighet og praktisk arbeid møtes på samme tomt.",
+    "landscapeImageAlt": "Opparbeidet hage ved et hus",
+    "landscapeImageCaption": "Klargjøring av grunnen og opparbeiding.",
+    "finishedImageAlt": "Ferdig opparbeidet hage og uteområde",
+    "finishedImageCaption": "Et uteområde som fungerer som en helhet."
   },
   "footer": {
     "copyright": "© {{year}} {{companyName}}"

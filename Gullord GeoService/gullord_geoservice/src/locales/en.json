@@ -1,8 +1,7 @@
 {
   "nav": {
     "services": "Services",
-    "projects": "Projects",
-    "contacts": "Contact",
+    "contacts": "Contacts",
     "requestQuote": "Request a quote",
     "about": "About us",
     "chooseLanguage": "Choose language",
@@ -54,6 +53,7 @@
     "title": "Services",
     "previousImage": "Previous image",
     "nextImage": "Next image",
+    "imageLabel": "Image",
     "whatWeDo": "What we do",
     "whenToContact": "When to contact us",
     "outcome": "Deliverable",
@@ -211,11 +211,6 @@
       }
     }
   },
-  "projects": {
-    "title": "Projects",
-    "galleryIntro": "Photos of our landscaping work are now shown under the Landscape Works service.",
-    "galleryLink": "View landscape works"
-  },
   "contacts": {
     "title": "Contact us",
     "email": "Email",
@@ -231,12 +226,41 @@
     "emailNotConfigured": "The recipient email address has not been set up yet. Please contact us by phone in the meantime."
   },
   "about": {
-    "title": "About us",
-    "paragraphs": [
-      "Welcome to Gullord GeoService. We provide accurate, reliable surveying and planning services tailored to each project's needs. With extensive experience, we help clients make informed decisions based on precise measurements and clear documentation.",
-      "Our work includes property surveys, topographic mapping and setting out construction projects. We use modern technology and established methods to deliver dependable results.",
-      "Get in touch to discuss your project. We look forward to hearing from you."
-    ]
+    "heroAlt": "A surveyor at work in a Norwegian landscape",
+    "heroCaption": "From your property to the finished solution.",
+    "approachEyebrow": "01 / Our approach",
+    "approachTitle": "One plot. Many connected decisions.",
+    "approachHeading": "A good solution goes beyond the drawing.",
+    "approachParagraphs": [
+      "Surveying, land use, wastewater systems and outdoor construction affect one another. That is why we consider what happens before and after each part of the work.",
+      "Gullord GeoService provides surveying, land-use planning, map digitization, site plans and terrain profiles, landscape construction and wastewater solutions.",
+      "You can involve us for one specific task or for several connected stages. We start with your goals and the information already available."
+    ],
+    "principlesEyebrow": "02 / How we work",
+    "principlesTitle": "How we work",
+    "principlesImageAlt": "Surveying equipment on a property",
+    "principlesImageCaption": "Accurate source data connects the plan to the landscape.",
+    "principles": [
+      {
+        "title": "Accuracy you can rely on",
+        "description": "We use the available data and verify what is needed on site. A clear starting point helps you make informed decisions."
+      },
+      {
+        "title": "Clear communication",
+        "description": "We agree on the scope, expected result and next steps. We explain technical choices in plain language."
+      },
+      {
+        "title": "A solution that fits the site",
+        "description": "We consider the property's character, how it will be used and related work. The plan and its implementation should function as one whole."
+      }
+    ],
+    "projectsEyebrow": "03 / From plan to ground",
+    "projectsTitle": "From plan to landscape",
+    "projectsIntro": "Technical accuracy and practical work come together on the same property.",
+    "landscapeImageAlt": "Landscaped garden beside a house",
+    "landscapeImageCaption": "Ground preparation and landscape construction.",
+    "finishedImageAlt": "Completed garden and outdoor space",
+    "finishedImageCaption": "An outdoor space designed as a whole."
   },
   "footer": {
     "copyright": "© {{year}} {{companyName}}"

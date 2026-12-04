@@ -74,13 +74,6 @@ function Services() {
                   </p>
                   <h2 id={`service-title-${service.id}`}>{content.title}</h2>
                   <p className="service-description">{content.intro}</p>
-                  <div className="service-when">
-                    <p className="service-label">{t("services.whenToContact")}</p>
-                    <p>{content.whenToContact}</p>
-                  </div>
-                  <Link className="service-contact-link" to="/contacts">
-                    {t("nav.requestQuote")}
-                  </Link>
                   {service.images ? (
                     <div className="service-media service-carousel">
                       <Slider {...carouselSettings}>
@@ -100,7 +93,27 @@ function Services() {
                     <div className="service-media">
                       <img src={service.image} alt={content.title} />
                     </div>
-                  ) : null}
+                  ) : (
+                    <div
+                      className="service-media service-media-placeholder"
+                      role="img"
+                      aria-label={`${String(index + 1).padStart(2, "0")} / ${t(
+                        "services.imageLabel",
+                      )}`}
+                    >
+                      <span className="service-media-placeholder-label">
+                        {String(index + 1).padStart(2, "0")} /{" "}
+                        {t("services.imageLabel")}
+                      </span>
+                    </div>
+                  )}
+                  <div className="service-when">
+                    <p className="service-label">{t("services.whenToContact")}</p>
+                    <p>{content.whenToContact}</p>
+                  </div>
+                  <Link className="service-contact-link" to="/contacts">
+                    {t("nav.requestQuote")}
+                  </Link>
                 </div>
                 <div className="service-details">
                   <p className="service-label">{t("services.whatWeDo")}</p>

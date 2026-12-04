@@ -60,15 +60,6 @@ function NavBar() {
             className={({ isActive }) =>
               `ahref${isActive ? " active" : ""}`
             }
-            to="/projects"
-            onClick={closeMenu}
-          >
-            <p className="nav-button">{t("nav.projects")}</p>
-          </NavLink>
-          <NavLink
-            className={({ isActive }) =>
-              `ahref${isActive ? " active" : ""}`
-            }
             to="/about"
             onClick={closeMenu}
           >
@@ -81,7 +72,7 @@ function NavBar() {
             to="/contacts"
             onClick={closeMenu}
           >
-            <p className="nav-button">{t("nav.requestQuote")}</p>
+            <p className="nav-button">{t("nav.contacts")}</p>
           </NavLink>
           <div className="language-switcher">
             <button
