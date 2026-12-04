@@ -3,102 +3,169 @@
     "services": "Tjänster",
     "projects": "Projekt",
     "contacts": "Kontakt",
+    "requestQuote": "Be om en offert",
     "about": "Om oss",
     "chooseLanguage": "Välj språk",
     "openMenu": "Öppna menyn",
     "closeMenu": "Stäng menyn"
   },
   "metadata": {
-    "description": "Gullord GeoService erbjuder mätning, planering och landskapsbyggande."
+    "description": "Gullord GeoService erbjuder utsättning och inmätning, plan- och situationsritningar, digitalisering av kartor, anläggning av utemiljöer och projektering av avloppsanläggningar."
   },
   "home": {
-    "title": "Från mätning till färdiga utemiljöer",
-    "heroIntro": "Mätning, detalj- och situationsplaner, digitalisering av kartor, landskapsbyggande och avloppssystem – samlat hos en erfaren partner.",
+    "eyebrow": "Gullord GeoService · Lillehammer",
+    "title": "Från tomt till färdig lösning – med ett team",
+    "heroIntro": "Vi mäter, planerar och utformar utemiljöer. Du får rätt kompetens samlad från första mätningen till det färdiga resultatet.",
+    "contactCta": "Be om en offert",
     "cta": "Se våra tjänster",
     "introTitle": "Om Gullord GeoService",
-    "intro": "Vi har lång erfarenhet av kommunal planering och reglering. Vi erbjuder tjänster av hög kvalitet och arbetar effektivt, med fokus på nödvändiga myndighetsgodkännanden.",
-    "servicesTitle": "Våra tjänster",
+    "intro": "Vi har lång erfarenhet av kommunal samhällsplanering och detaljplanering. Vi levererar tjänster med hög fackmässig kvalitet och arbetar effektivt, med fokus på nödvändiga myndighetsbeslut.",
+    "servicesEyebrow": "01 / Tjänster",
+    "servicesTitle": "En partner. En helhetslösning.",
+    "servicesIntro": "Från noggrann mätning till genomtänkt planering och utemiljöer – vi samordnar arbetet utifrån din tomt.",
     "serviceLinks": {
       "surveying": "Utsättning och inmätning",
-      "planning": "Landskapsplanering",
+      "planning": "Planering och detaljplaner",
       "digitalization": "Digitalisering av kartor",
-      "landscaping": "Landskapsbyggande"
-    }
+      "landscaping": "Anläggning av utemiljöer"
+    },
+    "serviceDescriptions": {
+      "surveying": "Noggranna mätningar ger en trygg grund för nästa steg.",
+      "planning": "Planer för byggnader, mark och vatten – anpassade till fastigheten.",
+      "landscaping": "Utemiljöer där praktiska lösningar möter naturen."
+    },
+    "serviceDetails": {
+      "surveying": [
+        "Geodetiskt underlag",
+        "Gränsutmärkning",
+        "Utsättning av byggnader",
+        "Inmätning av färdigt arbete"
+      ],
+      "planning": [
+        "Situations- och detaljplaner",
+        "Lokala avloppslösningar",
+        "Hantering av dagvatten",
+        "Nödvändiga myndighetskontakter"
+      ],
+      "landscaping": [
+        "Trädgårds- och utemiljöplaner",
+        "Plantering och grönytor",
+        "Gångvägar och markbeläggning",
+        "Landskapsplanering"
+      ]
+    },
+    "process": {
+      "eyebrow": "02 / Arbetsprocess",
+      "title": "En tydlig plan från första samtalet",
+      "steps": [
+        {
+          "title": "Samtal",
+          "description": "Vi pratar om dina mål, går igenom underlaget och kommer överens om omfattningen."
+        },
+        {
+          "title": "Mätning på plats",
+          "description": "Vi mäter fastigheten och samlar in de uppgifter som projektet behöver."
+        },
+        {
+          "title": "Plan och samordning",
+          "description": "Vi tar fram en lösning och följer upp nödvändiga avstämningar."
+        },
+        {
+          "title": "Färdigt underlag",
+          "description": "Du får mätningar och ritningar som grund för det fortsatta arbetet."
+        }
+      ]
+    },
+    "aboutEyebrow": "03 / Om oss",
+    "contactEyebrow": "04 / Kontakta oss",
+    "contactTitle": "Låt oss prata om din fastighet",
+    "contactIntro": "Berätta lite om fastigheten och dina planer. Vi hjälper dig att hitta en bra utgångspunkt."
   },
   "services": {
     "title": "Tjänster",
+    "previousImage": "Föregående bild",
+    "nextImage": "Nästa bild",
     "items": {
       "landscaping": {
-        "title": "Landskapsbyggande",
+        "title": "Anläggning av utemiljöer",
+        "imageAlt": "Exempel på anläggningsarbete {{number}}",
         "paragraphs": [
-          "Landskapsbyggande innebär att utforma och anlägga den omgivande miljön, inklusive att anlägga och sköta grönytor.",
-          "Arbetet omfattar landskaps- och trädgårdsdesign, byggnation och landskapsförvaltning. Utformningen utgår från kundens önskemål, trädgårdens estetik, säkerhet, biologisk mångfald och hållbarhet.",
-          "Våra arbeten omfattar byggnation av trä- och stenstrukturer, markplanering, gångvägar och stenläggning samt anläggning och skötsel av grönytor."
+          "Arbetet omfattar planering, utformning och anläggning av utemiljöer, inklusive etablering och skötsel av grönytor.",
+          "Vi anpassar utformningen efter kundens önskemål, platsens karaktär, säkerhet, biologisk mångfald och hållbarhet.",
+          "Arbetet kan omfatta trä- och stenkonstruktioner, markbearbetning, gångvägar och beläggning samt plantering och skötsel av grönytor."
         ]
       },
       "surveying": {
         "title": "Utsättning och inmätning",
         "paragraphs": [
-          "Utsättning och inmätning av planerade åtgärder, till exempel stugor och bostäder."
+          "Vi utför utsättning och inmätning av planerade åtgärder, till exempel stugor och bostäder.",
+          "Noggranna mätningar ger ett tillförlitligt underlag för placering och dokumentation i byggprojekt."
         ]
       },
       "planning": {
-        "title": "Detaljplanering",
+        "title": "Planering och detaljplaner",
         "paragraphs": [
-          "Vi tar fram rumsliga framtidsvisioner med varierande detaljeringsgrad. Vårt arbete omfattar kommunala översiktsplaner och detaljplaner, detaljerad landskapsutformning för utemiljöer, landskapsarkitektoniska skisser och projekteringslösningar.",
-          "Vi utför detaljplanering och har för närvarande kapacitet att ta fram plankartor. Med Focus Arealplan kan vi snabbt leverera kvalitetssäkrade SOSI-data enligt era specifikationer och behov.",
-          "Vi tar fram slutliga planförslag utifrån kundens idéer och i enlighet med kommunens översiktsplan. Planerna innehåller plankartor, planbestämmelser och planbeskrivningar som uppfyller kraven i plan- och bygglagen.",
+          "Vi tar fram markanvändningsplaner på olika detaljnivåer – från kommunala översiktsplaner och detaljplaner till utformning av utemiljöer, landskapskoncept och projekteringsunderlag.",
+          "Vi tar fram plankartor i Focus Arealplan och kan leverera kvalitetssäkrade SOSI-data enligt projektets specifikationer och behov.",
+          "Vi utarbetar planförslag utifrån kundens idéer och i enlighet med gällande kommunala planer. Underlaget kan omfatta plankarta, planbestämmelser och planbeskrivning enligt plan- och bygglagen.",
           "Vi utför risk- och sårbarhetsanalyser samt konsekvensbedömningar."
         ]
       },
       "digitalization": {
         "title": "Digitalisering av kartor",
         "paragraphs": [
-          "Vi använder främst AutoCAD Focus Arealplan för att skapa tvådimensionella illustrationer. På så sätt kan vi ge kunden en så tydlig och realistisk bild som möjligt av vårt förslag."
+          "Vi använder främst AutoCAD Focus Arealplan för att skapa tvådimensionella illustrationer av planförslag.",
+          "Illustrationerna ger kunden en tydligare och mer realistisk bild av den föreslagna lösningen."
         ]
       },
       "sitePlans": {
         "title": "Situationsplaner och terrängprofiler",
         "paragraphs": [
-          "Vi tar fram situationsplaner som underlag för bygglovsansökningar enligt plan- och bygglagen. De visar landskapsutformningen och byggnadens placering i terrängen.",
-          "Terrängprofiler redovisar schaktning, fyllning och höjduppgifter."
+          "Vi tar fram situationsplaner som underlag för bygglovsansökningar enligt plan- och bygglagen. De visar byggnadens placering på tomten och hur utemiljön är utformad.",
+          "Terrängprofiler visar planerad schaktning, fyllning och höjdsättning."
         ]
       },
       "wastewater": {
         "title": "Avloppssystem",
         "paragraphs": [
-          "Vi projekterar avloppsanläggningar och tar fram utsläppsansökningar för gles bebyggelse.",
-          "Arbetet omfattar markundersökningar och ansökningar enligt miljöbalken och plan- och bygglagen, med ansvar för ansvarig sökande och projektör."
+          "Vi projekterar avloppsanläggningar och tar fram ansökningar om utsläppstillstånd för områden med gles bebyggelse.",
+          "Arbetet kan omfatta markundersökningar och ansökningar enligt miljöbalken och plan- och bygglagen. Vi kan vid behov ta ansvar som ansvarig sökande och projektör."
         ]
       }
     }
   },
   "projects": {
     "title": "Projekt",
-    "imageAlt": "Projekt {{number}}",
-    "previous": "Föregående projekt",
-    "next": "Nästa projekt"
+    "galleryIntro": "Bilder från våra anläggningsarbeten finns nu under tjänsten Anläggning av utemiljöer.",
+    "galleryLink": "Se anläggning av utemiljöer"
   },
   "contacts": {
     "title": "Kontakta oss",
     "email": "E-post",
     "address": "Adress",
     "registrationNumber": "Organisationsnummer",
-    "phone": "Telefon"
+    "phone": "Telefon",
+    "emailModuleTitle": "Skicka ett meddelande",
+    "emailModuleIntro": "När mottagaradressen har lagts till öppnas meddelandet i ditt e-postprogram.",
+    "name": "Namn",
+    "message": "Meddelande",
+    "sendEmail": "Öppna e-postprogrammet",
+    "emailSubject": "Förfrågan från webbplatsen",
+    "emailNotConfigured": "Mottagarens e-postadress är inte konfigurerad ännu. Kontakta oss gärna per telefon så länge."
   },
   "about": {
     "title": "Om oss",
     "paragraphs": [
-      "Välkommen till Gullord GeoService! Vi erbjuder noggranna och pålitliga mät- och planeringstjänster som anpassas efter dina behov. Med lång erfarenhet hjälper vi våra kunder att fatta välgrundade beslut genom exakta mätningar och detaljerade rapporter.",
-      "Vårt team använder modern teknik och branschpraxis för att leverera tjänster av hög kvalitet. Vi hjälper till med fastighetsmätning, topografisk kartläggning och utsättning för byggprojekt.",
-      "Tack för att du väljer oss som din pålitliga partner. Vi ser fram emot att hjälpa dig!"
+      "Välkommen till Gullord GeoService. Vi erbjuder noggranna och tillförlitliga tjänster inom mätning och planering, anpassade efter varje projekts behov. Med lång erfarenhet hjälper vi våra kunder att fatta välgrundade beslut utifrån exakta mätningar och tydlig dokumentation.",
+      "Vi arbetar med fastighetsmätning, topografisk kartläggning och utsättning för byggprojekt. Modern teknik och etablerade arbetsmetoder bidrar till kvaliteten i våra leveranser.",
+      "Kontakta oss gärna för att prata om ditt projekt. Vi ser fram emot att höra från dig."
     ]
   },
   "footer": {
     "contactsTitle": "Länkar",
     "serviceLinksTitle": "Användbara länkar",
     "contactTitle": "Kontakt",
-    "copyright": "© 2025 Alla rättigheter förbehållna.",
+    "copyright": "© {{year}} Alla rättigheter förbehållna.",
     "trademarks": "Alla varumärken tillhör sina respektive ägare."
   }
 }

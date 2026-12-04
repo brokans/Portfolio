@@ -1,5 +1,6 @@
 const contactDetails = {
   companyName: "Gullord GeoService",
+  emailAddress: "",
   registrationNumber: "915934382",
   address: ["Storgata 117", "2615 Lillehammer"],
   mapUrl:

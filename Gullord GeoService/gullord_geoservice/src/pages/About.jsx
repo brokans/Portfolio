@@ -8,6 +8,13 @@ function About() {
 
   return (
     <div className="about_container">
+      <div className="main-img-container compact-hero">
+        <img
+          className="main-img"
+          src="/images/Norway_work.jpg"
+          alt=""
+        />
+      </div>
       <div className="about">
         <h1>{t("about.title")}</h1>
         {paragraphs.map((paragraph) => (

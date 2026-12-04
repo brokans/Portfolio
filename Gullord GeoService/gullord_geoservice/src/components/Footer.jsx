@@ -124,7 +124,7 @@ function Footer() {
         </section>
 
         <div className="text-center p-4">
-          {t("footer.copyright")} <br />
+          {t("footer.copyright", { year: new Date().getFullYear() })} <br />
           {t("footer.trademarks")}
         </div>
       </footer>

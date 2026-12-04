@@ -12,3 +12,11 @@
   height: 90vh;
   margin-top: 0;
 }
+
+.compact-hero {
+  height: 45vh;
+}
+
+.compact-hero .main-img {
+  transform: translateY(-25%);
+}

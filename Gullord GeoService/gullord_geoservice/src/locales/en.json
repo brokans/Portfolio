@@ -3,102 +3,169 @@
     "services": "Services",
     "projects": "Projects",
     "contacts": "Contact",
+    "requestQuote": "Request a quote",
     "about": "About us",
     "chooseLanguage": "Choose language",
     "openMenu": "Open menu",
     "closeMenu": "Close menu"
   },
   "metadata": {
-    "description": "Gullord GeoService provides surveying, planning and landscape construction services."
+    "description": "Gullord GeoService provides land surveying, zoning and site plans, map digitization, landscape works and wastewater system design."
   },
   "home": {
-    "title": "From surveying to complete outdoor spaces",
-    "heroIntro": "Surveying, zoning and site plans, map digitization, landscape construction and wastewater systems—all from one experienced partner.",
+    "eyebrow": "Gullord GeoService · Lillehammer",
+    "title": "From your plot to a complete solution—with one team",
+    "heroIntro": "We survey, plan and shape outdoor spaces, bringing the right expertise together from the first measurement to the finished result.",
+    "contactCta": "Request a quote",
     "cta": "Explore our services",
     "introTitle": "About Gullord GeoService",
-    "intro": "We have extensive experience in municipal planning and regulation. We provide high-quality services efficiently, with an emphasis on securing the necessary public approvals.",
-    "servicesTitle": "Our services",
+    "intro": "We have extensive experience in municipal land-use planning and zoning. We deliver technically sound services efficiently, with a focus on the required public approvals.",
+    "servicesEyebrow": "01 / Our services",
+    "servicesTitle": "One partner. A complete solution.",
+    "servicesIntro": "From precise surveying to considered planning and outdoor spaces, we coordinate the work around your site.",
     "serviceLinks": {
-      "surveying": "Surveying",
-      "planning": "Landscape planning",
-      "digitalization": "Digitization of land maps",
-      "landscaping": "Landscape construction"
-    }
+      "surveying": "Land surveying",
+      "planning": "Land-use planning",
+      "digitalization": "Map digitization",
+      "landscaping": "Landscape works"
+    },
+    "serviceDescriptions": {
+      "surveying": "Accurate measurements provide a reliable starting point.",
+      "planning": "Plans for buildings, terrain and water, tailored to your property.",
+      "landscaping": "Outdoor spaces where practical design meets nature."
+    },
+    "serviceDetails": {
+      "surveying": [
+        "Geodetic base plans",
+        "Boundary marking",
+        "Building set-out",
+        "As-built surveys"
+      ],
+      "planning": [
+        "Site and zoning plans",
+        "Local wastewater solutions",
+        "Stormwater management",
+        "Required authority coordination"
+      ],
+      "landscaping": [
+        "Garden and outdoor-space plans",
+        "Planting and green areas",
+        "Paths and paved surfaces",
+        "Landscape planning"
+      ]
+    },
+    "process": {
+      "eyebrow": "02 / Our process",
+      "title": "A clear plan from the first conversation",
+      "steps": [
+        {
+          "title": "Consultation",
+          "description": "We discuss your goals, review the available information and agree on the scope."
+        },
+        {
+          "title": "On-site survey",
+          "description": "We survey the property and collect the information needed for the project."
+        },
+        {
+          "title": "Plan and coordination",
+          "description": "We prepare a solution and follow up on the necessary coordination."
+        },
+        {
+          "title": "Project documentation",
+          "description": "You receive measurements and drawings to support the next steps."
+        }
+      ]
+    },
+    "aboutEyebrow": "03 / About us",
+    "contactEyebrow": "04 / Get in touch",
+    "contactTitle": "Let’s talk about your property",
+    "contactIntro": "Tell us a little about your property and plans. We’ll help you find a good way to get started."
   },
   "services": {
     "title": "Services",
+    "previousImage": "Previous image",
+    "nextImage": "Next image",
     "items": {
       "landscaping": {
-        "title": "Landscape Construction",
+        "title": "Landscape Works",
+        "imageAlt": "Landscape work example {{number}}",
         "paragraphs": [
-          "Landscape construction is the design and construction of the surrounding environment, including the establishment and maintenance of green areas.",
-          "It includes landscape and garden design, construction and landscape management. Our designs are based on the customer's wishes, garden aesthetics, safety, biodiversity and sustainability.",
-          "Our work includes building wooden and stone structures, grading land, installing walkways and paving, and establishing and maintaining green areas."
+          "Landscape works include planning, designing and developing outdoor spaces, including creating and maintaining green areas.",
+          "We shape each design around the customer's wishes, the character of the site, safety, biodiversity and sustainability.",
+          "Work may include building timber and stone features, shaping terrain, creating paths and paved areas, and planting and maintaining green spaces."
         ]
       },
       "surveying": {
         "title": "Land Surveying",
         "paragraphs": [
-          "Setting out and measuring planned works, such as cabins and homes."
+          "We set out and survey planned works, including cabins and homes.",
+          "Accurate measurements provide a reliable basis for construction layout and project documentation."
         ]
       },
       "planning": {
-        "title": "Landscape Planning",
+        "title": "Land-use Planning",
         "paragraphs": [
-          "We create spatial visions for the future at varying levels of detail. Our work includes municipal master plans and detailed development plans, detailed landscape designs for outdoor spaces, landscape architecture concepts and project designs.",
-          "We undertake zoning plans and currently have capacity to prepare planning maps. Using Focus Arealplan, we can quickly deliver validated SOSI data according to your specifications and requirements.",
-          "We prepare final planning proposals based on the client's ideas and in accordance with the municipal plan. The plans include maps, regulatory provisions and a plan description that meet the requirements of the Planning and Building Act.",
-          "We conduct risk and vulnerability analyses and impact assessments."
+          "We prepare land-use plans at different levels of detail, from municipal master plans and detailed zoning plans to outdoor-space designs, landscape concepts and project design documentation.",
+          "We prepare planning maps using Focus Arealplan and can deliver quality-assured SOSI data in line with project specifications and requirements.",
+          "We develop plan proposals based on the client's ideas and in accordance with the applicable municipal plan. Documentation may include a planning map, zoning provisions and a plan description prepared in line with the Planning and Building Act.",
+          "We prepare risk and vulnerability analyses and impact assessments."
         ]
       },
       "digitalization": {
-        "title": "Digitization of Land Maps",
+        "title": "Map Digitization",
         "paragraphs": [
-          "We mainly use AutoCAD Focus Arealplan to create two-dimensional illustrations. This helps us give the customer as clear and realistic an overview as possible of our proposed design."
+          "We primarily use AutoCAD Focus Arealplan to create two-dimensional illustrations of planning proposals.",
+          "These visuals give clients a clearer, more realistic view of the proposed solution."
         ]
       },
       "sitePlans": {
         "title": "Site Plans and Terrain Profiles",
         "paragraphs": [
-          "We prepare site plans for building permit applications in accordance with the Planning and Building Act. They show the landscape design and the building's placement in the terrain.",
-          "Terrain profiles include cut-and-fill areas and elevation data."
+          "We prepare site plans to support building permit applications under the Planning and Building Act. They show the proposed building's position on the site and the layout of its outdoor surroundings.",
+          "Terrain profiles show proposed cut and fill, together with elevation data."
         ]
       },
       "wastewater": {
         "title": "Wastewater Systems",
         "paragraphs": [
-          "We design wastewater systems and prepare discharge permit applications for dispersed settlements.",
-          "This includes ground investigations and applications under the Pollution Control Act and the Planning and Building Act, with responsibility assigned to the responsible applicant and designer."
+          "We design wastewater systems and prepare discharge permit applications for sparsely populated areas.",
+          "The work may include ground investigations and applications under the Pollution Control Act and the Planning and Building Act. Where applicable, we can take responsibility as the applicant and designer."
         ]
       }
     }
   },
   "projects": {
     "title": "Projects",
-    "imageAlt": "Project {{number}}",
-    "previous": "Previous project",
-    "next": "Next project"
+    "galleryIntro": "Photos of our landscaping work are now shown under the Landscape Works service.",
+    "galleryLink": "View landscape works"
   },
   "contacts": {
     "title": "Contact us",
     "email": "Email",
     "address": "Address",
-    "registrationNumber": "Organization number",
-    "phone": "Phone"
+    "registrationNumber": "Business registration number",
+    "phone": "Phone",
+    "emailModuleTitle": "Send us a message",
+    "emailModuleIntro": "Once a recipient address is configured, your email app will open with the message.",
+    "name": "Name",
+    "message": "Message",
+    "sendEmail": "Open email app",
+    "emailSubject": "Website inquiry",
+    "emailNotConfigured": "The recipient email address has not been set up yet. Please contact us by phone in the meantime."
   },
   "about": {
     "title": "About us",
     "paragraphs": [
-      "Welcome to Gullord GeoService! We provide accurate and reliable surveying and planning services tailored to your needs. With extensive experience, we help our clients make informed decisions through precise measurements and detailed reports.",
-      "Our team uses modern technology and industry practices to deliver high-quality services. We assist with property surveys, topographic mapping and setting out construction projects.",
-      "Thank you for choosing us as your trusted partner. We look forward to helping you!"
+      "Welcome to Gullord GeoService. We provide accurate, reliable surveying and planning services tailored to each project's needs. With extensive experience, we help clients make informed decisions based on precise measurements and clear documentation.",
+      "Our work includes property surveys, topographic mapping and setting out construction projects. We use modern technology and established methods to deliver dependable results.",
+      "Get in touch to discuss your project. We look forward to hearing from you."
     ]
   },
   "footer": {
     "contactsTitle": "Links",
     "serviceLinksTitle": "Useful links",
     "contactTitle": "Contact",
-    "copyright": "© 2025 All rights reserved.",
+    "copyright": "© {{year}} All rights reserved.",
     "trademarks": "All trademarks are the property of their respective owners."
   }
 }

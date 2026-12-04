@@ -6,13 +6,34 @@ import "../styles/Contacts.css";
 
 function Contacts() {
   const { t } = useTranslation();
+  const [emailStatus, setEmailStatus] = React.useState("");
+
+  const handleEmailSubmit = (event) => {
+    event.preventDefault();
+
+    if (!contactDetails.emailAddress) {
+      setEmailStatus(t("contacts.emailNotConfigured"));
+      return;
+    }
+
+    const formData = new FormData(event.currentTarget);
+    const name = formData.get("name");
+    const email = formData.get("email");
+    const message = formData.get("message");
+    const subject = encodeURIComponent(`${t("contacts.emailSubject")} - ${name}`);
+    const body = encodeURIComponent(
+      `${t("contacts.name")}: ${name}\n${t("contacts.email")}: ${email}\n\n${message}`,
+    );
+
+    window.location.href = `mailto:${contactDetails.emailAddress}?subject=${subject}&body=${body}`;
+  };
 
   return (
     <div className="contacts_container">
-      <div className="main-img-container">
+      <div className="main-img-container compact-hero">
         <img
           className="main-img"
-          src="/images/IMG-2347.jpg"
+          src="/images/Norway_forest.jpg"
           alt=""
         />
       </div>
@@ -49,6 +70,40 @@ function Contacts() {
             ))}
           </div>
         </div>
+        <section className="email-module" aria-labelledby="email-module-title">
+          <h2 id="email-module-title">{t("contacts.emailModuleTitle")}</h2>
+          <p>{t("contacts.emailModuleIntro")}</p>
+          <form
+            aria-labelledby="email-module-title"
+            onSubmit={handleEmailSubmit}
+          >
+            <div className="email-form-grid">
+              <label>
+                {t("contacts.name")}
+                <input name="name" type="text" autoComplete="name" required />
+              </label>
+              <label>
+                {t("contacts.email")}
+                <input
+                  name="email"
+                  type="email"
+                  autoComplete="email"
+                  required
+                />
+              </label>
+            </div>
+            <label>
+              {t("contacts.message")}
+              <textarea name="message" rows="5" required />
+            </label>
+            <button type="submit">{t("contacts.sendEmail")}</button>
+            {emailStatus && (
+              <p className="email-form-status" role="alert">
+                {emailStatus}
+              </p>
+            )}
+          </form>
+        </section>
       </div>
       <Footer />
     </div>

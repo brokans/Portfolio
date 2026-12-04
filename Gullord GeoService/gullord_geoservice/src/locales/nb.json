@@ -3,101 +3,169 @@
     "services": "Tjenester",
     "projects": "Prosjekter",
     "contacts": "Kontakt",
+    "requestQuote": "Be om et tilbud",
     "about": "Om oss",
     "chooseLanguage": "Velg språk",
     "openMenu": "Åpne meny",
     "closeMenu": "Lukk meny"
   },
   "metadata": {
-    "description": "Gullord GeoService tilbyr oppmåling, reguleringsplanlegging og landskapsarbeid."
+    "description": "Gullord GeoService tilbyr oppmåling, regulerings- og situasjonsplaner, digitalisering av kart, landskapsarbeid og prosjektering av avløpsanlegg."
   },
   "home": {
-    "title": "Fra oppmåling til ferdige uteområder",
-    "heroIntro": "Oppmåling, regulerings- og situasjonsplaner, digitalisering av kart, landskapsbygging og avløpsanlegg – samlet hos én erfaren fagpartner.",
+    "eyebrow": "Gullord GeoService · Lillehammer",
+    "title": "Fra tomt til ferdig løsning – med ett team",
+    "heroIntro": "Vi måler opp, planlegger og utformer uteområder. Du får fagkompetansen samlet fra første måling til ferdig resultat.",
+    "contactCta": "Be om et tilbud",
     "cta": "Se våre tjenester",
     "introTitle": "Om Gullord GeoService",
-    "intro": "Vi har bred og lang erfaring med kommunal planlegging og regulering. Vi tilbyr tjenester av høy faglig kvalitet, utført effektivt med vekt på nødvendige offentlige godkjenninger.",
-    "servicesTitle": "Våre tjenester",
+    "intro": "Vi har lang erfaring med kommunal arealplanlegging og regulering. Vi leverer faglig solide tjenester på en effektiv måte, med vekt på nødvendige offentlige godkjenninger.",
+    "servicesEyebrow": "01 / Tjenester",
+    "servicesTitle": "Én partner. En helhetlig løsning.",
+    "servicesIntro": "Fra nøyaktig oppmåling til gjennomtenkt planlegging og uteområder – vi samordner arbeidet med utgangspunkt i tomten din.",
     "serviceLinks": {
       "surveying": "Oppmåling",
       "planning": "Reguleringsplaner",
-      "digitalization": "Digitalisering av landkart",
-      "landscaping": "Landskapsbygging"
-    }
+      "digitalization": "Digitalisering av kart",
+      "landscaping": "Landskapsarbeid"
+    },
+    "serviceDescriptions": {
+      "surveying": "Nøyaktige målinger gir et trygt grunnlag for neste steg.",
+      "planning": "Planer for bygg, terreng og vann tilpasset eiendommen.",
+      "landscaping": "Uteområder der praktiske løsninger og natur møtes."
+    },
+    "serviceDetails": {
+      "surveying": [
+        "Geodetisk grunnlag",
+        "Grensepåvisning",
+        "Utstikking av bygg",
+        "Innmåling av ferdig arbeid"
+      ],
+      "planning": [
+        "Situasjons- og reguleringsplaner",
+        "Lokale avløpsløsninger",
+        "Håndtering av overvann",
+        "Nødvendige myndighetsavklaringer"
+      ],
+      "landscaping": [
+        "Hage- og uteområder",
+        "Beplantning og grøntarealer",
+        "Stier og dekker",
+        "Landskapsplanlegging"
+      ]
+    },
+    "process": {
+      "eyebrow": "02 / Arbeidsprosess",
+      "title": "En tydelig plan fra første samtale",
+      "steps": [
+        {
+          "title": "Samtale",
+          "description": "Vi snakker om målene dine, går gjennom grunnlaget og avklarer omfanget."
+        },
+        {
+          "title": "Oppmåling på stedet",
+          "description": "Vi måler opp tomten og samler inn nødvendige prosjektdata."
+        },
+        {
+          "title": "Plan og avklaringer",
+          "description": "Vi utarbeider løsningen og følger opp nødvendige avklaringer."
+        },
+        {
+          "title": "Ferdig dokumentasjon",
+          "description": "Du får målinger og tegninger som grunnlag for videre arbeid."
+        }
+      ]
+    },
+    "aboutEyebrow": "03 / Om oss",
+    "contactEyebrow": "04 / Ta kontakt",
+    "contactTitle": "La oss snakke om tomten din",
+    "contactIntro": "Fortell oss litt om eiendommen og planene dine. Vi hjelper deg med å finne et godt utgangspunkt."
   },
   "services": {
     "title": "Tjenester",
+    "previousImage": "Forrige bilde",
+    "nextImage": "Neste bilde",
     "items": {
       "landscaping": {
-        "title": "Landskapsbygging",
+        "title": "Landskapsarbeid",
+        "imageAlt": "Eksempel på landskapsarbeid {{number}}",
         "paragraphs": [
-          "Landskapsbygging er utforming og bygging av det omkringliggende miljøet, som inkluderer etablering og vedlikehold av grøntområder.",
-          "Landskapsbygging omfatter landskaps- og hagedesign, konstruksjon og landskapsforvaltning. Designet er basert på kundens ønsker, hagens estetikk, sikkerhet, naturens mangfold og bærekraft.",
-          "Arbeidsoppgavene som utføres av oss omfatter bygging av tre- og steinkonstruksjoner, jordplanlegging, montering av fortau og belegning, samt etablering og vedlikehold av grøntområder."
+          "Landskapsarbeid omfatter planlegging, utforming og opparbeiding av uteområder, inkludert etablering og vedlikehold av grøntarealer.",
+          "Vi tilpasser utformingen til kundens ønsker, stedets særpreg, sikkerhet, naturmangfold og bærekraft.",
+          "Arbeidet kan omfatte bygging av tre- og steinkonstruksjoner, terrengforming, etablering av gangveier og dekker samt planting og vedlikehold av grøntområder."
         ]
       },
       "surveying": {
         "title": "Oppmåling",
         "paragraphs": [
-          "Utstikking og innmåling av prosjekterte tiltak, som hytter og boliger."
+          "Vi utfører utstikking og innmåling av planlagte tiltak, blant annet hytter og boliger.",
+          "Nøyaktige målinger gir et godt grunnlag for plassering og dokumentasjon i byggeprosjekter."
         ]
       },
       "planning": {
         "title": "Reguleringsplaner",
         "paragraphs": [
-          "Vi utfører reguleringsplaner og har for tiden ledig kapasitet til å utarbeide plankart. Vi bruker Focus Arealplan og kan raskt levere kontrollerte SOSI-data i henhold til deres spesifikasjoner og behov.",
-          "Vi utarbeider endelige planforslag basert på kundens ideer, i samsvar med kommuneplanen. Planene inneholder plankart, reguleringsbestemmelser og planbeskrivelse i tråd med kravene i plan- og bygningsloven.",
-          "Vi utfører risiko- og sårbarhetsanalyser og konsekvensutredninger."
+          "Vi utarbeider arealplaner på ulike detaljnivåer – fra kommunale planer og reguleringsplaner til utforming av uteområder, landskapsarkitektoniske skisser og prosjekteringsgrunnlag.",
+          "Vi utarbeider plankart og bruker Focus Arealplan til å levere kvalitetssikrede SOSI-data i tråd med prosjektets spesifikasjoner og behov.",
+          "Vi utarbeider planforslag på grunnlag av kundens ideer og i samsvar med kommuneplanen. Dokumentasjonen kan omfatte plankart, reguleringsbestemmelser og planbeskrivelse i tråd med plan- og bygningsloven.",
+          "Vi utarbeider risiko- og sårbarhetsanalyser (ROS-analyser) og konsekvensutredninger."
         ]
       },
       "digitalization": {
-        "title": "Digitalisering av landkart",
+        "title": "Digitalisering av kart",
         "paragraphs": [
-          "Vi bruker hovedsakelig AutoCAD Focus Arealplan til å lage todimensjonale illustrasjoner. På den måten forsøker vi å gi kunden en så tydelig og realistisk oversikt som mulig over det vi har utarbeidet."
+          "Vi bruker hovedsakelig AutoCAD Focus Arealplan til å lage todimensjonale illustrasjoner av planforslag.",
+          "Illustrasjonene gir kunden en tydeligere og mer realistisk oversikt over den foreslåtte løsningen."
         ]
       },
       "sitePlans": {
         "title": "Situasjonsplaner",
         "paragraphs": [
-          "Vi utarbeider situasjonsplaner som grunnlag for byggesøknader i henhold til plan- og bygningsloven. Planene viser landskapsutformingen og bygningens plassering i terrenget.",
-          "Terrengprofiler utarbeides med skjæring, fylling og høydeangivelser."
+          "Vi utarbeider situasjonsplaner som vedlegg til byggesøknader i henhold til plan- og bygningsloven. Planene viser bygningens plassering i terrenget og utformingen av uteområdet.",
+          "Terrengprofiler viser planlagt skjæring, fylling og høydeangivelser."
         ]
       },
       "wastewater": {
         "title": "Avløpsanlegg",
         "paragraphs": [
-          "Prosjektering og utarbeiding av utslippssøknader for spredt bebyggelse.",
-          "Omfatter grunnundersøkelser og søknader etter forurensningsloven og plan- og bygningsloven, med ansvarsrett for ansvarlig søker og prosjekterende."
+          "Vi prosjekterer avløpsanlegg og utarbeider søknader om utslippstillatelse for spredt bebyggelse.",
+          "Arbeidet kan omfatte grunnundersøkelser og søknader etter forurensningsloven og plan- og bygningsloven. Vi kan ivareta ansvarsrett som ansvarlig søker og prosjekterende."
         ]
       }
     }
   },
   "projects": {
     "title": "Prosjekter",
-    "imageAlt": "Prosjekt {{number}}",
-    "previous": "Forrige prosjekt",
-    "next": "Neste prosjekt"
+    "galleryIntro": "Bilder fra landskapsarbeidene våre vises nå under tjenesten Landskapsarbeid.",
+    "galleryLink": "Se landskapsarbeid"
   },
   "contacts": {
     "title": "Kontakt oss",
     "email": "E-post",
     "address": "Adresse",
     "registrationNumber": "Organisasjonsnummer",
-    "phone": "Telefon"
+    "phone": "Telefon",
+    "emailModuleTitle": "Send oss en melding",
+    "emailModuleIntro": "Når mottakeradressen er lagt inn, åpnes meldingen i e-postprogrammet ditt.",
+    "name": "Navn",
+    "message": "Melding",
+    "sendEmail": "Åpne e-postprogrammet",
+    "emailSubject": "Henvendelse fra nettsiden",
+    "emailNotConfigured": "Mottakerens e-postadresse er ikke lagt inn ennå. Ta gjerne kontakt på telefon i mellomtiden."
   },
   "about": {
     "title": "Om oss",
     "paragraphs": [
-      "Velkommen til Gullord GeoService! Vi tilbyr nøyaktige og pålitelige oppmålings- og plantjenester, tilpasset dine behov. Med lang erfaring hjelper vi kundene våre med å ta gode beslutninger gjennom presise målinger og detaljerte rapporter.",
-      "Teamet vårt bruker moderne teknologi og bransjepraksis for å levere tjenester av høy kvalitet. Vi bistår med eiendomsoppmåling, topografisk kartlegging og utstikking for byggeprosjekter.",
-      "Takk for at du velger oss som din samarbeidspartner. Vi ser frem til å hjelpe deg!"
+      "Velkommen til Gullord GeoService. Vi tilbyr nøyaktige og pålitelige tjenester innen oppmåling og planlegging, tilpasset behovene i hvert prosjekt. Med lang erfaring hjelper vi kundene våre med å ta gode beslutninger på grunnlag av presise målinger og grundig dokumentasjon.",
+      "Vi arbeider med eiendomsoppmåling, topografisk kartlegging og utstikking for byggeprosjekter. Moderne teknologi og etablerte arbeidsmetoder bidrar til kvalitet i leveransene våre.",
+      "Ta gjerne kontakt for en prat om prosjektet ditt. Vi ser frem til å høre fra deg."
     ]
   },
   "footer": {
     "contactsTitle": "Lenker",
     "serviceLinksTitle": "Nyttige lenker",
     "contactTitle": "Kontakt",
-    "copyright": "© 2025 Alle rettigheter forbeholdt.",
+    "copyright": "© {{year}} Alle rettigheter forbeholdt.",
     "trademarks": "Alle varemerker tilhører sine respektive eiere."
   }
 }
