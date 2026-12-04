@@ -1,42 +1,12 @@
 import React, { useEffect } from "react";
-import { useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Slider from "react-slick";
 import Footer from "../components/Footer";
+import serviceItems from "../data/serviceItems";
 import "../styles/Services.css";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-
-const serviceItems = [
-  {
-    id: "landscaping",
-    topic: "garden-design",
-    images: [
-      "/images/1b180091-fc4a-4214-8e42-b9045d563cd9.jpg",
-      "/images/2e6fbfc6-0cc1-424c-87c2-26f670b8c388.jpg",
-      "/images/641b8853-d902-47f8-ad57-e8b18795b8d7.jpg",
-      "/images/ec1101e4-9829-4382-8ff8-883e4d20e8a0.jpg",
-      "/images/89927085-8252-4b37-88e9-112911487726.jpg",
-    ],
-  },
-  {
-    id: "surveying",
-    topic: "land-surveying",
-    image: "/images/Maam-tmine-main.jpg",
-  },
-  {
-    id: "planning",
-    topic: "landscape-planning",
-    image: "/images/IMG-0328.jpg",
-  },
-  {
-    id: "digitalization",
-    topic: "digitalization",
-    image: "/images/IMG-0329.jpg",
-  },
-  { id: "sitePlans", topic: "terrain-section" },
-  { id: "wastewater", topic: "sewage-systems" },
-];
 
 function SliderArrow({ className, onClick, style, label }) {
   return (
@@ -84,54 +54,76 @@ function Services() {
       <div className="intro-text">
         <h1>{t("services.title")}</h1>
       </div>
-      <hr />
       <div className="services">
-        {serviceItems.map((service) => {
-          const paragraphs = t(
-            `services.items.${service.id}.paragraphs`,
-            { returnObjects: true },
-          );
+        {serviceItems.map((service, index) => {
+          const content = t(`services.items.${service.id}`, {
+            returnObjects: true,
+          });
 
           return (
-            <React.Fragment key={service.id}>
-            <div
-              className={`service${
-                service.image || service.images ? "" : " service-text-only"
-              }`}
+            <section
+              className="service"
+              key={service.id}
               id={service.topic}
+              aria-labelledby={`service-title-${service.id}`}
             >
-              {service.images ? (
-                <div className="service-img service-carousel">
-                  <Slider {...carouselSettings}>
-                    {service.images.map((image, index) => (
-                      <div key={image}>
-                        <img
-                          src={image}
-                          alt={t(`services.items.${service.id}.imageAlt`, {
-                            number: index + 1,
-                          })}
-                        />
-                      </div>
+              <div className="service-layout">
+                <div className="service-intro">
+                  <p className="service-kicker">
+                    {String(index + 1).padStart(2, "0")} / {content.category}
+                  </p>
+                  <h2 id={`service-title-${service.id}`}>{content.title}</h2>
+                  <p className="service-description">{content.intro}</p>
+                  <div className="service-when">
+                    <p className="service-label">{t("services.whenToContact")}</p>
+                    <p>{content.whenToContact}</p>
+                  </div>
+                  <Link className="service-contact-link" to="/contacts">
+                    {t("nav.requestQuote")}
+                  </Link>
+                  {service.images ? (
+                    <div className="service-media service-carousel">
+                      <Slider {...carouselSettings}>
+                        {service.images.map((image, imageIndex) => (
+                          <div key={image}>
+                            <img
+                              src={image}
+                              alt={t(`services.items.${service.id}.imageAlt`, {
+                                number: imageIndex + 1,
+                              })}
+                            />
+                          </div>
+                        ))}
+                      </Slider>
+                    </div>
+                  ) : service.image ? (
+                    <div className="service-media">
+                      <img src={service.image} alt={content.title} />
+                    </div>
+                  ) : null}
+                </div>
+                <div className="service-details">
+                  <p className="service-label">{t("services.whatWeDo")}</p>
+                  <ol className="service-task-list">
+                    {content.tasks.map(({ title, description }, taskIndex) => (
+                      <li key={title}>
+                        <span className="service-task-number">
+                          {String(taskIndex + 1).padStart(2, "0")}
+                        </span>
+                        <div>
+                          <h3>{title}</h3>
+                          <p>{description}</p>
+                        </div>
+                      </li>
                     ))}
-                  </Slider>
+                  </ol>
+                  <div className="service-outcome">
+                    <p className="service-label">{t("services.outcome")}</p>
+                    <p>{content.result}</p>
+                  </div>
                 </div>
-              ) : service.image ? (
-                <div className="service-img">
-                  <img
-                    src={service.image}
-                    alt={t(`services.items.${service.id}.title`)}
-                  />
-                </div>
-              ) : null}
-              <div className="service-txt">
-                <h2>{t(`services.items.${service.id}.title`)}</h2>
-                {paragraphs.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
-                ))}
               </div>
-            </div>
-            <hr />
-            </React.Fragment>
+            </section>
           );
         })}
       </div>

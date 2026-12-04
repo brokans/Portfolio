@@ -179,8 +179,8 @@
 .home-service-card {
   position: relative;
   display: block;
-  min-height: 310px;
-  padding: 26px 24px;
+  min-height: 220px;
+  padding: 26px 24px 52px;
   border: 1px solid rgb(29 60 48 / 16%);
   background: #fff;
   color: var(--home-ink);
@@ -214,34 +214,18 @@
 
 .home-service-card > p,
 .home-process-step > p {
-  margin: 0 0 18px;
+  margin: 0;
   color: var(--home-muted);
   line-height: 1.55;
 }
 
-.home-service-card ul {
-  display: grid;
-  gap: 8px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.home-service-card li {
-  position: relative;
-  padding-left: 15px;
-  font-size: 0.88rem;
-  line-height: 1.4;
-}
-
-.home-service-card li::before {
+.home-service-card::after {
   position: absolute;
-  top: 0.63em;
-  left: 0;
-  width: 6px;
-  height: 1px;
-  background: var(--home-rust);
-  content: "";
+  right: 24px;
+  bottom: 24px;
+  color: var(--home-rust);
+  font-size: 1.2rem;
+  content: "↗";
 }
 
 .home-process {
@@ -363,7 +347,7 @@
   }
 
   .home-service-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .home-service-card {
@@ -408,7 +392,11 @@
   }
 
   .home-service-card {
-    padding: 24px 20px;
+    padding: 24px 20px 50px;
+  }
+
+  .home-service-grid {
+    grid-template-columns: 1fr;
   }
 
   .home-process-list {

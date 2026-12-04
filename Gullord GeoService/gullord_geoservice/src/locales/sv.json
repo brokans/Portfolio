@@ -23,37 +23,6 @@
     "servicesEyebrow": "01 / Tjänster",
     "servicesTitle": "En partner. En helhetslösning.",
     "servicesIntro": "Från noggrann mätning till genomtänkt planering och utemiljöer – vi samordnar arbetet utifrån din tomt.",
-    "serviceLinks": {
-      "surveying": "Utsättning och inmätning",
-      "planning": "Planering och detaljplaner",
-      "digitalization": "Digitalisering av kartor",
-      "landscaping": "Anläggning av utemiljöer"
-    },
-    "serviceDescriptions": {
-      "surveying": "Noggranna mätningar ger en trygg grund för nästa steg.",
-      "planning": "Planer för byggnader, mark och vatten – anpassade till fastigheten.",
-      "landscaping": "Utemiljöer där praktiska lösningar möter naturen."
-    },
-    "serviceDetails": {
-      "surveying": [
-        "Geodetiskt underlag",
-        "Gränsutmärkning",
-        "Utsättning av byggnader",
-        "Inmätning av färdigt arbete"
-      ],
-      "planning": [
-        "Situations- och detaljplaner",
-        "Lokala avloppslösningar",
-        "Hantering av dagvatten",
-        "Nödvändiga myndighetskontakter"
-      ],
-      "landscaping": [
-        "Trädgårds- och utemiljöplaner",
-        "Plantering och grönytor",
-        "Gångvägar och markbeläggning",
-        "Landskapsplanering"
-      ]
-    },
     "process": {
       "eyebrow": "02 / Arbetsprocess",
       "title": "En tydlig plan från första samtalet",
@@ -85,52 +54,160 @@
     "title": "Tjänster",
     "previousImage": "Föregående bild",
     "nextImage": "Nästa bild",
+    "whatWeDo": "Det här gör vi",
+    "whenToContact": "När ska du kontakta oss?",
+    "outcome": "Leverans",
     "items": {
       "landscaping": {
+        "category": "En färdig utemiljö",
         "title": "Anläggning av utemiljöer",
-        "imageAlt": "Exempel på anläggningsarbete {{number}}",
-        "paragraphs": [
-          "Arbetet omfattar planering, utformning och anläggning av utemiljöer, inklusive etablering och skötsel av grönytor.",
-          "Vi anpassar utformningen efter kundens önskemål, platsens karaktär, säkerhet, biologisk mångfald och hållbarhet.",
-          "Arbetet kan omfatta trä- och stenkonstruktioner, markbearbetning, gångvägar och beläggning samt plantering och skötsel av grönytor."
-        ]
+        "intro": "Vi för lösningen för utemiljön från plan till verklighet. Vi samordnar markarbeten, gångvägar och plantering till en helhet som är praktisk att använda.",
+        "whenToContact": "När planen för utemiljön är klar, eller när du vill förbättra tomten, anlägga gångvägar eller förnya planteringen.",
+        "tasks": [
+          {
+            "title": "Markarbeten",
+            "description": "Vi förbereder marken och formar de överenskomna höjderna."
+          },
+          {
+            "title": "Vägar och beläggning",
+            "description": "Vi anlägger gångvägar och ytor med de valda materialen."
+          },
+          {
+            "title": "Gräsmatta och planteringsytor",
+            "description": "Vi förbereder växtjorden och anlägger gräsmatta och planteringsytor."
+          },
+          {
+            "title": "Färdigställande av utemiljön",
+            "description": "Vi städar arbetsområdet och färdigställer övergångarna mellan arbetsmomenten."
+          }
+        ],
+        "result": "En färdig utemiljö enligt överenskommen omfattning, där mark, gångvägar och plantering fungerar som en helhet.",
+        "imageAlt": "Exempel på anläggningsarbete {{number}}"
       },
       "surveying": {
+        "category": "Ett noggrant underlag",
         "title": "Utsättning och inmätning",
-        "paragraphs": [
-          "Vi utför utsättning och inmätning av planerade åtgärder, till exempel stugor och bostäder.",
-          "Noggranna mätningar ger ett tillförlitligt underlag för placering och dokumentation i byggprojekt."
-        ]
+        "intro": "En fungerande lösning börjar med noggranna uppgifter. Vi mäter den befintliga situationen och markerar planerade åtgärder i terrängen.",
+        "whenToContact": "Före projektering, när byggarbetet börjar eller för dokumentation av färdiga arbeten.",
+        "tasks": [
+          {
+            "title": "Geodetisk grundkarta",
+            "description": "Vi mäter mark, byggnader och synliga ledningar som underlag för projekteringen."
+          },
+          {
+            "title": "Gränsmarkering",
+            "description": "Vi markerar gränspunkter utifrån tillgängliga gränsuppgifter."
+          },
+          {
+            "title": "Utsättning av byggnad",
+            "description": "Vi markerar byggnadens projekterade placering noggrant i terrängen."
+          },
+          {
+            "title": "Inmätning av färdigt arbete",
+            "description": "Vi mäter färdiga byggnader och anläggningar och tar fram relationsritningar."
+          }
+        ],
+        "result": "Mätdata och ritningar enligt överenskommen omfattning, som ger ett tillförlitligt underlag för fortsatt projektering och byggande."
       },
       "planning": {
-        "title": "Planering och detaljplaner",
-        "paragraphs": [
-          "Vi tar fram markanvändningsplaner på olika detaljnivåer – från kommunala översiktsplaner och detaljplaner till utformning av utemiljöer, landskapskoncept och projekteringsunderlag.",
-          "Vi tar fram plankartor i Focus Arealplan och kan leverera kvalitetssäkrade SOSI-data enligt projektets specifikationer och behov.",
-          "Vi utarbetar planförslag utifrån kundens idéer och i enlighet med gällande kommunala planer. Underlaget kan omfatta plankarta, planbestämmelser och planbeskrivning enligt plan- och bygglagen.",
-          "Vi utför risk- och sårbarhetsanalyser samt konsekvensbedömningar."
-        ]
+        "category": "Markanvändning",
+        "title": "Markanvändningsplanering",
+        "intro": "Vi undersöker möjligheterna för markanvändning och kopplar dina mål till tomtens egenskaper, tillgänglighet och gällande begränsningar.",
+        "whenToContact": "När du vill bedöma hur marken kan användas eller förbereda nästa steg i utvecklingen av en fastighet.",
+        "tasks": [
+          {
+            "title": "Analys av nuläget",
+            "description": "Vi går igenom den befintliga situationen, tillgängligt underlag och gällande begränsningar."
+          },
+          {
+            "title": "Lösning för markanvändning",
+            "description": "Vi planerar principerna för markanvändningen och sambanden mellan de olika områdena."
+          },
+          {
+            "title": "Tillfarter och anslutningar",
+            "description": "Vi bedömer rörelser, tillfarter och möjliga anslutningar till teknisk infrastruktur."
+          },
+          {
+            "title": "Förberedelse för samordning",
+            "description": "Vi sammanställer underlag för att presentera lösningen och stämma av den med berörda parter."
+          }
+        ],
+        "result": "En genomtänkt lösning för markanvändningen med överenskomna skisser och förklaringar som underlag för nästa beslut."
       },
       "digitalization": {
+        "category": "Digitala kartor",
         "title": "Digitalisering av kartor",
-        "paragraphs": [
-          "Vi använder främst AutoCAD Focus Arealplan för att skapa tvådimensionella illustrationer av planförslag.",
-          "Illustrationerna ger kunden en tydligare och mer realistisk bild av den föreslagna lösningen."
-        ]
+        "intro": "Vi för över papperskartor och äldre ritningar till en digital arbetsmiljö och strukturerar informationen för fortsatt planering.",
+        "whenToContact": "När kartor eller äldre ritningar finns på papper, som skannade kopior eller i format som behöver förberedas för fortsatt användning.",
+        "tasks": [
+          {
+            "title": "Digitalisering av papperskartor",
+            "description": "Vi förbereder befintligt kartmaterial för fortsatt digital bearbetning."
+          },
+          {
+            "title": "Vektorisering av kartobjekt",
+            "description": "Vi ritar kartobjekt som separata, redigerbara punkter och ytor."
+          },
+          {
+            "title": "Koppling till koordinater",
+            "description": "Vi kopplar kartan till tillgängliga grunddata och rätt koordinatsystem."
+          },
+          {
+            "title": "Strukturering av data",
+            "description": "Vi organiserar lager, beteckningar och filer efter överenskommet användningsområde."
+          }
+        ],
+        "result": "Strukturerade digitala kartdata i överenskommet format. Resultatet beror på kvaliteten på källmaterialet."
       },
       "sitePlans": {
+        "category": "Planer och profiler",
         "title": "Situationsplaner och terrängprofiler",
-        "paragraphs": [
-          "Vi tar fram situationsplaner som underlag för bygglovsansökningar enligt plan- och bygglagen. De visar byggnadens placering på tomten och hur utemiljön är utformad.",
-          "Terrängprofiler visar planerad schaktning, fyllning och höjdsättning."
-        ]
+        "intro": "Vi visar var objekt placeras på tomten och hur marknivåerna förändras genom tydliga planer och profiler.",
+        "whenToContact": "Vid projektering av byggnader, vägar eller markarbeten där placering och höjder behöver dokumenteras.",
+        "tasks": [
+          {
+            "title": "Situationsplaner",
+            "description": "Vi tar fram planer som visar objektens placering och inbördes förhållanden."
+          },
+          {
+            "title": "Längdprofiler",
+            "description": "Vi visar hur marknivåerna förändras längs en vald sträcka eller väg."
+          },
+          {
+            "title": "Tvärprofiler",
+            "description": "Vi tar fram tvärsnitt för att jämföra markens form och höjder."
+          },
+          {
+            "title": "Redovisning av höjder",
+            "description": "Vi sammanställer nödvändiga höjdpunkter och höjdvärden i ritningarna."
+          }
+        ],
+        "result": "Överenskomna situationsplaner och terrängprofiler som tydligt visar placering, höjder och hur den planerade lösningen passar in i terrängen."
       },
       "wastewater": {
+        "category": "Avloppslösningar",
         "title": "Avloppssystem",
-        "paragraphs": [
-          "Vi projekterar avloppsanläggningar och tar fram ansökningar om utsläppstillstånd för områden med gles bebyggelse.",
-          "Arbetet kan omfatta markundersökningar och ansökningar enligt miljöbalken och plan- och bygglagen. Vi kan vid behov ta ansvar som ansvarig sökande och projektör."
-        ]
+        "intro": "Vi planerar lösningar för insamling och hantering av avloppsvatten utifrån byggnadens användning och fastighetens förutsättningar.",
+        "whenToContact": "När ett byggprojekt behöver en ny eller uppgraderad lösning för hantering av avloppsvatten.",
+        "tasks": [
+          {
+            "title": "Inre och yttre avlopp",
+            "description": "Vi samordnar byggnadens avlopp med ledningssystemet på tomten."
+          },
+          {
+            "title": "Lokala avloppslösningar",
+            "description": "Vi bedömer lämpliga alternativ för uppsamling och rening på fastigheten."
+          },
+          {
+            "title": "Placering av ledningar och anläggningar",
+            "description": "Vi planerar placering och nödvändiga höjder för ledningar och anläggningar."
+          },
+          {
+            "title": "Samordning",
+            "description": "Vi tar fram ritningar och hjälper till att ordna nödvändiga avstämningar."
+          }
+        ],
+        "result": "Ett avloppsprojekt anpassat till fastighetens förutsättningar, med överenskomna ritningar och beskrivning."
       }
     }
   },

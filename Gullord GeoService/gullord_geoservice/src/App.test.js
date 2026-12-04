@@ -30,7 +30,7 @@ test("defaults to Norwegian and switches the site copy to Swedish", async () => 
       name: "Fra tomt til ferdig løsning – med ett team",
     }),
   ).toBeInTheDocument();
-  expect(container.querySelectorAll(".home-service-card")).toHaveLength(3);
+  expect(container.querySelectorAll(".home-service-card")).toHaveLength(6);
   expect(
     screen.getByRole("heading", {
       name: "En tydelig plan fra første samtale",
@@ -75,6 +75,75 @@ test("defaults to Norwegian and switches the site copy to Swedish", async () => 
   expect(document.documentElement.lang).toBe("sv");
 });
 
+test("shows all six updated services on the homepage and services page", () => {
+  const { container } = render(
+    <BrowserRouter>
+      <App />
+    </BrowserRouter>,
+  );
+
+  const expectedServices = [
+    "Uteanlegg",
+    "Oppmåling",
+    "Arealplanlegging",
+    "Digitalisering av kart",
+    "Situasjonsplaner og terrengprofiler",
+    "Avløpssystemer",
+  ];
+
+  expectedServices.forEach((title) => {
+    expect(screen.getByRole("heading", { name: title })).toBeInTheDocument();
+  });
+
+  fireEvent.click(screen.getByRole("link", { name: "Tjenester" }));
+
+  expect(container.querySelectorAll(".service")).toHaveLength(6);
+  expect(screen.getAllByText("Dette gjør vi")).toHaveLength(6);
+  expect(
+    screen.getByRole("heading", { name: "Geodetisk grunnlagskart" }),
+  ).toBeInTheDocument();
+  expect(
+    screen.getByRole("heading", { name: "Tilknytning til koordinater" }),
+  ).toBeInTheDocument();
+  expect(
+    screen.getByRole("heading", { name: "Situasjonsplaner" }),
+  ).toBeInTheDocument();
+});
+
+test("translates the expanded service list into English and Swedish", async () => {
+  await i18n.changeLanguage("en");
+  render(
+    <BrowserRouter>
+      <App />
+    </BrowserRouter>,
+  );
+
+  fireEvent.click(screen.getByRole("link", { name: "Services" }));
+  expect(
+    screen.getByRole("heading", { name: "Landscape Construction" }),
+  ).toBeInTheDocument();
+  expect(
+    screen.getByRole("heading", {
+      name: "Site Plans and Terrain Profiles",
+    }),
+  ).toBeInTheDocument();
+  expect(screen.getAllByText("What we do")).toHaveLength(6);
+
+  fireEvent.click(
+    screen.getByRole("button", { name: /Choose language: English/ }),
+  );
+  fireEvent.click(screen.getByRole("button", { name: "Svenska" }));
+  expect(
+    await screen.findByRole("heading", {
+      name: "Markanvändningsplanering",
+    }),
+  ).toBeInTheDocument();
+  expect(
+    screen.getByRole("heading", { name: "Avloppssystem" }),
+  ).toBeInTheDocument();
+  expect(screen.getAllByText("Det här gör vi")).toHaveLength(6);
+});
+
 test("marks the current navigation page as active", () => {
   render(
     <BrowserRouter>
@@ -97,7 +166,6 @@ test("uses the compact hero treatment on contact, service, and project pages", (
   );
 
   for (const linkName of [
-    "Be om et tilbud",
     "Tjenester",
     "Prosjekter",
     "Om oss",
@@ -105,6 +173,9 @@ test("uses the compact hero treatment on contact, service, and project pages", (
     fireEvent.click(screen.getByRole("link", { name: linkName }));
     expect(container.querySelector(".compact-hero .main-img")).toBeInTheDocument();
   }
+
+  fireEvent.click(container.querySelector(".nav-contact"));
+  expect(container.querySelector(".compact-hero .main-img")).toBeInTheDocument();
 });
 
 test("moves project photos into the landscaping service carousel", () => {
@@ -136,13 +207,13 @@ test("moves project photos into the landscaping service carousel", () => {
 });
 
 test("shows company contact details on the contacts page and in the footer", () => {
-  render(
+  const { container } = render(
     <BrowserRouter>
       <App />
     </BrowserRouter>,
   );
 
-  fireEvent.click(screen.getByRole("link", { name: "Be om et tilbud" }));
+  fireEvent.click(container.querySelector(".nav-contact"));
 
   expect(screen.getByRole("heading", { name: "Kontakt oss" })).toBeInTheDocument();
   expect(screen.getAllByText("915934382")).toHaveLength(2);

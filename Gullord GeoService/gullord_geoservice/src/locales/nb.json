@@ -23,37 +23,6 @@
     "servicesEyebrow": "01 / Tjenester",
     "servicesTitle": "Én partner. En helhetlig løsning.",
     "servicesIntro": "Fra nøyaktig oppmåling til gjennomtenkt planlegging og uteområder – vi samordner arbeidet med utgangspunkt i tomten din.",
-    "serviceLinks": {
-      "surveying": "Oppmåling",
-      "planning": "Reguleringsplaner",
-      "digitalization": "Digitalisering av kart",
-      "landscaping": "Landskapsarbeid"
-    },
-    "serviceDescriptions": {
-      "surveying": "Nøyaktige målinger gir et trygt grunnlag for neste steg.",
-      "planning": "Planer for bygg, terreng og vann tilpasset eiendommen.",
-      "landscaping": "Uteområder der praktiske løsninger og natur møtes."
-    },
-    "serviceDetails": {
-      "surveying": [
-        "Geodetisk grunnlag",
-        "Grensepåvisning",
-        "Utstikking av bygg",
-        "Innmåling av ferdig arbeid"
-      ],
-      "planning": [
-        "Situasjons- og reguleringsplaner",
-        "Lokale avløpsløsninger",
-        "Håndtering av overvann",
-        "Nødvendige myndighetsavklaringer"
-      ],
-      "landscaping": [
-        "Hage- og uteområder",
-        "Beplantning og grøntarealer",
-        "Stier og dekker",
-        "Landskapsplanlegging"
-      ]
-    },
     "process": {
       "eyebrow": "02 / Arbeidsprosess",
       "title": "En tydelig plan fra første samtale",
@@ -85,52 +54,160 @@
     "title": "Tjenester",
     "previousImage": "Forrige bilde",
     "nextImage": "Neste bilde",
+    "whatWeDo": "Dette gjør vi",
+    "whenToContact": "Når bør du kontakte oss?",
+    "outcome": "Leveranse",
     "items": {
       "landscaping": {
-        "title": "Landskapsarbeid",
-        "imageAlt": "Eksempel på landskapsarbeid {{number}}",
-        "paragraphs": [
-          "Landskapsarbeid omfatter planlegging, utforming og opparbeiding av uteområder, inkludert etablering og vedlikehold av grøntarealer.",
-          "Vi tilpasser utformingen til kundens ønsker, stedets særpreg, sikkerhet, naturmangfold og bærekraft.",
-          "Arbeidet kan omfatte bygging av tre- og steinkonstruksjoner, terrengforming, etablering av gangveier og dekker samt planting og vedlikehold av grøntområder."
-        ]
+        "category": "Ferdig uteområde",
+        "title": "Uteanlegg",
+        "intro": "Vi fører løsningen for uteområdet fra plan til terreng. Vi samordner grunnarbeid, gangveier og beplantning til en helhet som er god å bruke.",
+        "whenToContact": "Når planen for uteområdet er klar, eller du ønsker å opparbeide tomten, etablere veier eller fornye beplantningen.",
+        "tasks": [
+          {
+            "title": "Grunnarbeid",
+            "description": "Vi klargjør terrenget og former avtalte høyder."
+          },
+          {
+            "title": "Veier og dekker",
+            "description": "Vi anlegger gangveier og plasser med valgte materialer."
+          },
+          {
+            "title": "Plen og beplantning",
+            "description": "Vi klargjør vekstjord og etablerer plen og plantefelt."
+          },
+          {
+            "title": "Ferdigstilling av uteområdet",
+            "description": "Vi rydder arbeidsområdet og ferdigstiller overgangene mellom arbeidstrinnene."
+          }
+        ],
+        "result": "Et ferdig uteområde i avtalt omfang, der terreng, veier og beplantning fungerer som en helhet.",
+        "imageAlt": "Eksempel på landskapsarbeid {{number}}"
       },
       "surveying": {
+        "category": "Nøyaktig grunnlag",
         "title": "Oppmåling",
-        "paragraphs": [
-          "Vi utfører utstikking og innmåling av planlagte tiltak, blant annet hytter og boliger.",
-          "Nøyaktige målinger gir et godt grunnlag for plassering og dokumentasjon i byggeprosjekter."
-        ]
+        "intro": "Et godt resultat starter med nøyaktige data. Vi måler dagens situasjon og setter planlagte tiltak ut i terrenget.",
+        "whenToContact": "Før prosjektering, ved oppstart av byggearbeid eller for dokumentasjon av ferdige arbeider.",
+        "tasks": [
+          {
+            "title": "Geodetisk grunnlagskart",
+            "description": "Vi måler terreng, bygninger og synlige tekniske anlegg som grunnlag for prosjekteringen."
+          },
+          {
+            "title": "Grensemerking",
+            "description": "Vi markerer grensepunkter ut fra tilgjengelige grensedata."
+          },
+          {
+            "title": "Utstikking av bygning",
+            "description": "Vi setter bygningens prosjekterte plassering nøyaktig ut i terrenget."
+          },
+          {
+            "title": "Innmåling av ferdig arbeid",
+            "description": "Vi måler ferdige bygninger og anlegg og utarbeider som-bygget-tegninger."
+          }
+        ],
+        "result": "Måledata og tegninger i avtalt omfang som gir et pålitelig grunnlag for videre prosjektering og bygging."
       },
       "planning": {
-        "title": "Reguleringsplaner",
-        "paragraphs": [
-          "Vi utarbeider arealplaner på ulike detaljnivåer – fra kommunale planer og reguleringsplaner til utforming av uteområder, landskapsarkitektoniske skisser og prosjekteringsgrunnlag.",
-          "Vi utarbeider plankart og bruker Focus Arealplan til å levere kvalitetssikrede SOSI-data i tråd med prosjektets spesifikasjoner og behov.",
-          "Vi utarbeider planforslag på grunnlag av kundens ideer og i samsvar med kommuneplanen. Dokumentasjonen kan omfatte plankart, reguleringsbestemmelser og planbeskrivelse i tråd med plan- og bygningsloven.",
-          "Vi utarbeider risiko- og sårbarhetsanalyser (ROS-analyser) og konsekvensutredninger."
-        ]
+        "category": "Arealbruk",
+        "title": "Arealplanlegging",
+        "intro": "Vi vurderer mulighetene for arealbruk og knytter målene dine til tomtens egenskaper, adkomst og gjeldende begrensninger.",
+        "whenToContact": "Når du vil vurdere mulighetene for bruk av eiendommen eller forberede neste steg i utviklingen av tomten.",
+        "tasks": [
+          {
+            "title": "Analyse av utgangspunktet",
+            "description": "Vi gjennomgår dagens situasjon, tilgjengelige data og gjeldende begrensninger."
+          },
+          {
+            "title": "Arealbruksløsning",
+            "description": "Vi planlegger prinsippene for arealbruken og sammenhengen mellom de ulike områdene."
+          },
+          {
+            "title": "Adkomst og forbindelser",
+            "description": "Vi vurderer ferdsel, adkomst og mulige tilkoblinger til teknisk infrastruktur."
+          },
+          {
+            "title": "Forberedelse til avklaringer",
+            "description": "Vi samler nødvendig materiale for å presentere løsningen og innhente avklaringer."
+          }
+        ],
+        "result": "En gjennomarbeidet arealbruksløsning med avtalte skisser og forklaringer som grunnlag for videre beslutninger."
       },
       "digitalization": {
+        "category": "Digitale kart",
         "title": "Digitalisering av kart",
-        "paragraphs": [
-          "Vi bruker hovedsakelig AutoCAD Focus Arealplan til å lage todimensjonale illustrasjoner av planforslag.",
-          "Illustrasjonene gir kunden en tydeligere og mer realistisk oversikt over den foreslåtte løsningen."
-        ]
+        "intro": "Vi overfører papirkart og eldre tegninger til et digitalt arbeidsmiljø og organiserer informasjonen for videre planlegging.",
+        "whenToContact": "Når kart eller eldre tegninger finnes på papir, skannede kopier eller i formater som bør klargjøres for videre bruk.",
+        "tasks": [
+          {
+            "title": "Digitalisering av papirkart",
+            "description": "Vi klargjør eksisterende kartmateriale for videre digital bearbeiding."
+          },
+          {
+            "title": "Vektorisering av kartobjekter",
+            "description": "Vi tegner kartobjekter som separate, redigerbare punkter og flater."
+          },
+          {
+            "title": "Tilknytning til koordinater",
+            "description": "Vi knytter kartet til tilgjengelige grunnlagsdata og riktig koordinatsystem."
+          },
+          {
+            "title": "Organisering av data",
+            "description": "Vi organiserer lag, symboler og filer etter avtalt bruksområde."
+          }
+        ],
+        "result": "Oppdaterte digitale kartdata i avtalt format. Resultatet avhenger av kvaliteten på kildematerialet."
       },
       "sitePlans": {
-        "title": "Situasjonsplaner",
-        "paragraphs": [
-          "Vi utarbeider situasjonsplaner som vedlegg til byggesøknader i henhold til plan- og bygningsloven. Planene viser bygningens plassering i terrenget og utformingen av uteområdet.",
-          "Terrengprofiler viser planlagt skjæring, fylling og høydeangivelser."
-        ]
+        "category": "Planer og profiler",
+        "title": "Situasjonsplaner og terrengprofiler",
+        "intro": "Vi viser plasseringen av objekter på tomten og terrenghøydene gjennom tydelige planer og profiler.",
+        "whenToContact": "Ved prosjektering av bygninger, veier eller terrengarbeid der plassering og høyder må dokumenteres.",
+        "tasks": [
+          {
+            "title": "Situasjonsplaner",
+            "description": "Vi utarbeider planer som viser objektenes plassering og innbyrdes forhold."
+          },
+          {
+            "title": "Lengdeprofiler",
+            "description": "Vi viser hvordan terrenghøydene endrer seg langs en valgt trasé eller vei."
+          },
+          {
+            "title": "Tverrprofiler",
+            "description": "Vi lager tverrsnitt for å sammenligne terrengform og høyder."
+          },
+          {
+            "title": "Presentasjon av høyder",
+            "description": "Vi samler nødvendige høydepunkter og høydeverdier i tegningene."
+          }
+        ],
+        "result": "Avtalte situasjonsplaner og terrengprofiler som tydelig viser plassering, høyder og løsningens tilpasning til terrenget."
       },
       "wastewater": {
-        "title": "Avløpsanlegg",
-        "paragraphs": [
-          "Vi prosjekterer avløpsanlegg og utarbeider søknader om utslippstillatelse for spredt bebyggelse.",
-          "Arbeidet kan omfatte grunnundersøkelser og søknader etter forurensningsloven og plan- og bygningsloven. Vi kan ivareta ansvarsrett som ansvarlig søker og prosjekterende."
-        ]
+        "category": "Avløpsløsninger",
+        "title": "Avløpssystemer",
+        "intro": "Vi planlegger løsninger for oppsamling og håndtering av avløpsvann ut fra bygningens bruk og tomtens forhold.",
+        "whenToContact": "Når et byggeprosjekt trenger en ny eller oppgradert løsning for håndtering av avløpsvann.",
+        "tasks": [
+          {
+            "title": "Innvendig og utvendig avløp",
+            "description": "Vi samordner bygningens avløp med rørsystemet på tomten."
+          },
+          {
+            "title": "Lokale avløpsløsninger",
+            "description": "Vi vurderer aktuelle løsninger for oppsamling og rensing på eiendommen."
+          },
+          {
+            "title": "Plassering av rør og anlegg",
+            "description": "Vi planlegger plassering og nødvendige høyder for rør og anlegg."
+          },
+          {
+            "title": "Avklaringer",
+            "description": "Vi utarbeider tegninger og bistår med nødvendige avklaringer."
+          }
+        ],
+        "result": "Et avløpsprosjekt tilpasset tomtens forhold, med avtalte tegninger og beskrivelse."
       }
     }
   },

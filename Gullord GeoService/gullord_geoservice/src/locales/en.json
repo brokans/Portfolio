@@ -23,37 +23,6 @@
     "servicesEyebrow": "01 / Our services",
     "servicesTitle": "One partner. A complete solution.",
     "servicesIntro": "From precise surveying to considered planning and outdoor spaces, we coordinate the work around your site.",
-    "serviceLinks": {
-      "surveying": "Land surveying",
-      "planning": "Land-use planning",
-      "digitalization": "Map digitization",
-      "landscaping": "Landscape works"
-    },
-    "serviceDescriptions": {
-      "surveying": "Accurate measurements provide a reliable starting point.",
-      "planning": "Plans for buildings, terrain and water, tailored to your property.",
-      "landscaping": "Outdoor spaces where practical design meets nature."
-    },
-    "serviceDetails": {
-      "surveying": [
-        "Geodetic base plans",
-        "Boundary marking",
-        "Building set-out",
-        "As-built surveys"
-      ],
-      "planning": [
-        "Site and zoning plans",
-        "Local wastewater solutions",
-        "Stormwater management",
-        "Required authority coordination"
-      ],
-      "landscaping": [
-        "Garden and outdoor-space plans",
-        "Planting and green areas",
-        "Paths and paved surfaces",
-        "Landscape planning"
-      ]
-    },
     "process": {
       "eyebrow": "02 / Our process",
       "title": "A clear plan from the first conversation",
@@ -85,52 +54,160 @@
     "title": "Services",
     "previousImage": "Previous image",
     "nextImage": "Next image",
+    "whatWeDo": "What we do",
+    "whenToContact": "When to contact us",
+    "outcome": "Deliverable",
     "items": {
       "landscaping": {
-        "title": "Landscape Works",
-        "imageAlt": "Landscape work example {{number}}",
-        "paragraphs": [
-          "Landscape works include planning, designing and developing outdoor spaces, including creating and maintaining green areas.",
-          "We shape each design around the customer's wishes, the character of the site, safety, biodiversity and sustainability.",
-          "Work may include building timber and stone features, shaping terrain, creating paths and paved areas, and planting and maintaining green spaces."
-        ]
+        "category": "A finished outdoor space",
+        "title": "Landscape Construction",
+        "intro": "We take the outdoor-space plan from drawing to ground. We bring together earthworks, paths and planting to create a complete space that is practical to use.",
+        "whenToContact": "When you have a plan for your outdoor space, or want to improve the plot, build paths or renew the planting.",
+        "tasks": [
+          {
+            "title": "Earthworks",
+            "description": "We prepare the ground and shape it to the agreed levels."
+          },
+          {
+            "title": "Paths and paving",
+            "description": "We build paths and paved areas using the selected materials."
+          },
+          {
+            "title": "Lawns and planting beds",
+            "description": "We prepare the growing soil and establish lawns and planting beds."
+          },
+          {
+            "title": "Finishing the outdoor space",
+            "description": "We tidy the site and complete the transitions between work stages."
+          }
+        ],
+        "result": "A completed outdoor space to the agreed scope, where the terrain, paths and planting work together.",
+        "imageAlt": "Landscape work example {{number}}"
       },
       "surveying": {
+        "category": "An accurate starting point",
         "title": "Land Surveying",
-        "paragraphs": [
-          "We set out and survey planned works, including cabins and homes.",
-          "Accurate measurements provide a reliable basis for construction layout and project documentation."
-        ]
+        "intro": "Every sound solution starts with accurate data. We survey existing conditions and set out planned work on the ground.",
+        "whenToContact": "Before design, when construction begins, or to document completed work.",
+        "tasks": [
+          {
+            "title": "Geodetic base plan",
+            "description": "We survey the terrain, buildings and visible utilities to provide a basis for design."
+          },
+          {
+            "title": "Boundary marking",
+            "description": "We mark boundary points based on the available boundary information."
+          },
+          {
+            "title": "Building set-out",
+            "description": "We accurately mark the designed building position on the site."
+          },
+          {
+            "title": "As-built survey",
+            "description": "We survey completed buildings and structures and prepare as-built drawings."
+          }
+        ],
+        "result": "Survey data and drawings to the agreed scope, providing a reliable basis for the next design and construction stages."
       },
       "planning": {
+        "category": "Land use",
         "title": "Land-use Planning",
-        "paragraphs": [
-          "We prepare land-use plans at different levels of detail, from municipal master plans and detailed zoning plans to outdoor-space designs, landscape concepts and project design documentation.",
-          "We prepare planning maps using Focus Arealplan and can deliver quality-assured SOSI data in line with project specifications and requirements.",
-          "We develop plan proposals based on the client's ideas and in accordance with the applicable municipal plan. Documentation may include a planning map, zoning provisions and a plan description prepared in line with the Planning and Building Act.",
-          "We prepare risk and vulnerability analyses and impact assessments."
-        ]
+        "intro": "We explore land-use options and connect your goals with the site's characteristics, access and applicable restrictions.",
+        "whenToContact": "When you want to assess how land can be used or prepare for the next step in developing a property.",
+        "tasks": [
+          {
+            "title": "Review of existing conditions",
+            "description": "We review the current situation, available information and applicable restrictions."
+          },
+          {
+            "title": "Land-use solution",
+            "description": "We plan land-use principles and how the different areas relate to one another."
+          },
+          {
+            "title": "Access and connections",
+            "description": "We consider movement, access and possible utility connections."
+          },
+          {
+            "title": "Preparing for coordination",
+            "description": "We gather the material needed to present the solution and coordinate it with relevant parties."
+          }
+        ],
+        "result": "A considered land-use solution with agreed diagrams and explanations to support the next decisions."
       },
       "digitalization": {
+        "category": "Digital maps",
         "title": "Map Digitization",
-        "paragraphs": [
-          "We primarily use AutoCAD Focus Arealplan to create two-dimensional illustrations of planning proposals.",
-          "These visuals give clients a clearer, more realistic view of the proposed solution."
-        ]
+        "intro": "We bring paper maps and earlier drawings into a digital workspace and organize the information for further planning.",
+        "whenToContact": "When maps or older drawings are on paper, scanned copies or in formats that need to be prepared for further use.",
+        "tasks": [
+          {
+            "title": "Digitizing paper maps",
+            "description": "We prepare existing map material for further digital processing."
+          },
+          {
+            "title": "Vectorizing map features",
+            "description": "We draw map features as separate, editable points and areas."
+          },
+          {
+            "title": "Coordinate referencing",
+            "description": "We align the map with available source data and the appropriate coordinate system."
+          },
+          {
+            "title": "Organizing data",
+            "description": "We organize layers, symbols and files for the agreed purpose."
+          }
+        ],
+        "result": "Organized digital map data in the agreed format. The result depends on the quality of the source material."
       },
       "sitePlans": {
+        "category": "Plans and profiles",
         "title": "Site Plans and Terrain Profiles",
-        "paragraphs": [
-          "We prepare site plans to support building permit applications under the Planning and Building Act. They show the proposed building's position on the site and the layout of its outdoor surroundings.",
-          "Terrain profiles show proposed cut and fill, together with elevation data."
-        ]
+        "intro": "We show the location of site features and changes in ground levels through clear plans and profiles.",
+        "whenToContact": "When designing buildings, roads or earthworks that require documented locations and elevations.",
+        "tasks": [
+          {
+            "title": "Site plans",
+            "description": "We prepare plans showing the location of features and how they relate to one another."
+          },
+          {
+            "title": "Longitudinal profiles",
+            "description": "We show how ground levels change along a selected route or road."
+          },
+          {
+            "title": "Cross-sections",
+            "description": "We prepare cross-sections to compare terrain shape and elevations."
+          },
+          {
+            "title": "Presenting elevation data",
+            "description": "We compile the required elevation points and values in the drawings."
+          }
+        ],
+        "result": "Agreed site plans and terrain profiles that clearly show locations, elevations and how the proposed solution fits the terrain."
       },
       "wastewater": {
+        "category": "Wastewater solutions",
         "title": "Wastewater Systems",
-        "paragraphs": [
-          "We design wastewater systems and prepare discharge permit applications for sparsely populated areas.",
-          "The work may include ground investigations and applications under the Pollution Control Act and the Planning and Building Act. Where applicable, we can take responsibility as the applicant and designer."
-        ]
+        "intro": "We plan wastewater collection and treatment solutions to suit the building's use and the conditions on the property.",
+        "whenToContact": "When a building project needs a new or upgraded solution for handling wastewater.",
+        "tasks": [
+          {
+            "title": "Internal and external drainage",
+            "description": "We connect the building's drainage with the pipe system on the property."
+          },
+          {
+            "title": "On-site wastewater solutions",
+            "description": "We assess suitable options for collecting and treating wastewater on the property."
+          },
+          {
+            "title": "Pipework and facility layout",
+            "description": "We plan the locations and required elevations of pipes and facilities."
+          },
+          {
+            "title": "Coordination",
+            "description": "We prepare drawings and help arrange the required coordination."
+          }
+        ],
+        "result": "A wastewater system project suited to the property, with the agreed drawings and explanatory documentation."
       }
     }
   },

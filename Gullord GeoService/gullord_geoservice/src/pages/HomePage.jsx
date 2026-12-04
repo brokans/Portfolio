@@ -2,13 +2,8 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Footer from "../components/Footer";
+import serviceItems from "../data/serviceItems";
 import "../styles/HomePage.css";
-
-const serviceCards = [
-  { id: "surveying", topic: "land-surveying" },
-  { id: "planning", topic: "landscape-planning" },
-  { id: "landscaping", topic: "garden-design" },
-];
 
 function HomePage() {
   const { t } = useTranslation();
@@ -44,30 +39,19 @@ function HomePage() {
               <p>{t("home.servicesIntro")}</p>
             </div>
             <div className="home-service-grid">
-              {serviceCards.map(({ id, topic }, index) => {
-                const points = t(`home.serviceDetails.${id}`, {
-                  returnObjects: true,
-                });
-
-                return (
-                  <Link
-                    className="home-service-card"
-                    key={id}
-                    to={`/services?topic=${topic}`}
-                  >
-                    <span className="home-card-number">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <h3>{t(`home.serviceLinks.${id}`)}</h3>
-                    <p>{t(`home.serviceDescriptions.${id}`)}</p>
-                    <ul>
-                      {points.map((point) => (
-                        <li key={point}>{point}</li>
-                      ))}
-                    </ul>
-                  </Link>
-                );
-              })}
+              {serviceItems.map(({ id, topic }, index) => (
+                <Link
+                  className="home-service-card"
+                  key={id}
+                  to={`/services?topic=${topic}`}
+                >
+                  <span className="home-card-number">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <h3>{t(`services.items.${id}.title`)}</h3>
+                  <p>{t(`services.items.${id}.intro`)}</p>
+                </Link>
+              ))}
             </div>
           </div>
         </section>
