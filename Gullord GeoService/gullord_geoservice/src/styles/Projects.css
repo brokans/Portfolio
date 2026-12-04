@@ -1,0 +1,18 @@
+.projects_container {
+  width: 100%;
+  overflow: hidden;
+}
+
+.projects {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.project img {
+  display: flex;
+  width: auto;
+  height: 80vh;
+  margin: auto;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}

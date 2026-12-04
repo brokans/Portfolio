@@ -1,0 +1,96 @@
+.homepage_container {
+  overflow: hidden;
+}
+
+.home_main {
+  text-align: center;
+}
+
+.home_main_content {
+  display: block;
+  width: 80%;
+  margin: auto;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.home_main_txt {
+  width: 100%;
+  font-size: 1.4em;
+  padding-left: 50px;
+  margin: auto;
+  padding-top: 40px;
+  text-align: justify;
+  width: 50%;
+}
+
+.services_container_home {
+  margin: 20px;
+}
+
+.services_txt_home {
+  display: block;
+  width: 100%;
+  margin: auto;
+  margin-bottom: 40px;
+}
+
+.service_home {
+  display: flex;
+  width: 70%;
+  margin: auto;
+  padding: 10px;
+  flex-direction: column;
+}
+
+.link_home {
+  display: flex;
+  text-align: left;
+  align-items: center;
+  text-decoration: none;
+  color: black;
+}
+
+.link_home h3 {
+  margin-bottom: -20px;
+  text-align: bottom;
+}
+
+.home_icon {
+  height: 40px;
+  width: auto;
+  margin-right: 10px;
+}
+
+@media (max-width: 1360px) {
+  .home_main_content {
+    display: block;
+  }
+
+  .home_main_txt {
+    width: 100%;
+    margin-top: 40px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .home_main_content {
+    display: block;
+  }
+
+  .home_main_txt {
+    width: 100%;
+    margin-top: 40px;
+  }
+}
+
+@media (max-width: 900px) {
+  .home_main_content {
+    display: block;
+  }
+
+  .home_main_txt {
+    width: 100%;
+    margin-top: 40px;
+  }
+}

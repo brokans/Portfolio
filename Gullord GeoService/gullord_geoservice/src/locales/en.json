@@ -1,0 +1,100 @@
+{
+  "nav": {
+    "services": "Services",
+    "projects": "Projects",
+    "contacts": "Contact",
+    "about": "About us",
+    "chooseLanguage": "Choose language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "metadata": {
+    "description": "Gullord GeoService provides surveying, planning and landscape construction services."
+  },
+  "home": {
+    "title": "Land surveying",
+    "intro": "We have extensive experience in municipal planning and regulation. We provide high-quality services efficiently, with an emphasis on securing the necessary public approvals.",
+    "servicesTitle": "Our services",
+    "serviceLinks": {
+      "surveying": "Surveying",
+      "planning": "Landscape planning",
+      "digitalization": "Digitization of land maps",
+      "landscaping": "Landscape construction"
+    }
+  },
+  "services": {
+    "title": "Services",
+    "items": {
+      "landscaping": {
+        "title": "Landscape Construction",
+        "paragraphs": [
+          "Landscape construction is the design and construction of the surrounding environment, including the establishment and maintenance of green areas.",
+          "It includes landscape and garden design, construction and landscape management. Our designs are based on the customer's wishes, garden aesthetics, safety, biodiversity and sustainability.",
+          "Our work includes building wooden and stone structures, grading land, installing walkways and paving, and establishing and maintaining green areas."
+        ]
+      },
+      "surveying": {
+        "title": "Land Surveying",
+        "paragraphs": [
+          "Setting out and measuring planned works, such as cabins and homes."
+        ]
+      },
+      "planning": {
+        "title": "Landscape Planning",
+        "paragraphs": [
+          "We create spatial visions for the future at varying levels of detail. Our work includes municipal master plans and detailed development plans, detailed landscape designs for outdoor spaces, landscape architecture concepts and project designs.",
+          "We undertake zoning plans and currently have capacity to prepare planning maps. Using Focus Arealplan, we can quickly deliver validated SOSI data according to your specifications and requirements.",
+          "We prepare final planning proposals based on the client's ideas and in accordance with the municipal plan. The plans include maps, regulatory provisions and a plan description that meet the requirements of the Planning and Building Act.",
+          "We conduct risk and vulnerability analyses and impact assessments."
+        ]
+      },
+      "digitalization": {
+        "title": "Digitization of Land Maps",
+        "paragraphs": [
+          "We mainly use AutoCAD Focus Arealplan to create two-dimensional illustrations. This helps us give the customer as clear and realistic an overview as possible of our proposed design."
+        ]
+      },
+      "sitePlans": {
+        "title": "Site Plans and Terrain Profiles",
+        "paragraphs": [
+          "We prepare site plans for building permit applications in accordance with the Planning and Building Act. They show the landscape design and the building's placement in the terrain.",
+          "Terrain profiles include cut-and-fill areas and elevation data."
+        ]
+      },
+      "wastewater": {
+        "title": "Wastewater Systems",
+        "paragraphs": [
+          "We design wastewater systems and prepare discharge permit applications for dispersed settlements.",
+          "This includes ground investigations and applications under the Pollution Control Act and the Planning and Building Act, with responsibility assigned to the responsible applicant and designer."
+        ]
+      }
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "imageAlt": "Project {{number}}",
+    "previous": "Previous project",
+    "next": "Next project"
+  },
+  "contacts": {
+    "title": "Contact us",
+    "email": "Email",
+    "address": "Address",
+    "phone": "Phone"
+  },
+  "about": {
+    "title": "About us",
+    "paragraphs": [
+      "Welcome to Gullord GeoService! We provide accurate and reliable surveying and planning services tailored to your needs. With extensive experience, we help our clients make informed decisions through precise measurements and detailed reports.",
+      "Our team uses modern technology and industry practices to deliver high-quality services. We assist with property surveys, topographic mapping and setting out construction projects.",
+      "Thank you for choosing us as your trusted partner. We look forward to helping you!"
+    ]
+  },
+  "footer": {
+    "contactsTitle": "Links",
+    "serviceLinksTitle": "Useful links",
+    "contactTitle": "Contact",
+    "copyright": "© 2025 All rights reserved.",
+    "trademarks": "All trademarks are the property of their respective owners."
+  }
+}

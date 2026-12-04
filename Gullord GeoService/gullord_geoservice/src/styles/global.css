@@ -1,0 +1,14 @@
+hr {
+  width: 90%;
+  margin: auto;
+  color: darkgray;
+}
+
+h1 {
+  text-decoration: nounderline;
+}
+
+a:hover {
+  text-decoration: underline;
+  text-decoration-color: black;
+}

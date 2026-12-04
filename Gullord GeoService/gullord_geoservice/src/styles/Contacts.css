@@ -1,0 +1,11 @@
+.contacts_container {
+  overflow: hidden;
+}
+
+.contacts {
+  display: block;
+  width: 60%;
+  margin: auto;
+  text-align: left;
+  margin-bottom: 40px;
+}

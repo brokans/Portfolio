@@ -1,0 +1,14 @@
+.main-img-container {
+  margin-bottom: 40px;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+.main-img {
+  width: 100%;
+  object-fit: cover;
+  object-position: center 80%;
+  height: 90vh;
+  margin-top: 0;
+}
