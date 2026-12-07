@@ -197,7 +197,7 @@ test("redirects old Projects URLs to the services page", async () => {
   ).toBeInTheDocument();
 });
 
-test("uses compact heroes on contact and services, and the About page layout", () => {
+test("uses a compact services hero and the updated contact and About layouts", () => {
   const { container } = render(
     <BrowserRouter>
       <App />
@@ -218,7 +218,8 @@ test("uses compact heroes on contact and services, and the About page layout", (
   );
 
   fireEvent.click(container.querySelector(".nav-contact"));
-  expect(container.querySelector(".compact-hero .main-img")).toBeInTheDocument();
+  expect(container.querySelector(".contacts-page")).toBeInTheDocument();
+  expect(container.querySelector(".compact-hero")).not.toBeInTheDocument();
 });
 
 test("translates the About page content into English and Swedish", async () => {
@@ -271,6 +272,32 @@ test("shows landscaping photos in the service carousel", () => {
   ]);
 });
 
+test("translates the contact page into English and Swedish", async () => {
+  await i18n.changeLanguage("en");
+  render(
+    <MemoryRouter initialEntries={["/contacts"]}>
+      <App />
+    </MemoryRouter>,
+  );
+
+  expect(
+    screen.getByRole("heading", { name: "Let’s talk about your plans." }),
+  ).toBeInTheDocument();
+  expect(
+    screen.getByRole("heading", { name: "Send us an inquiry" }),
+  ).toBeInTheDocument();
+
+  fireEvent.click(screen.getByRole("button", { name: /Choose language/ }));
+  fireEvent.click(screen.getByRole("button", { name: "Svenska" }));
+
+  expect(
+    await screen.findByRole("heading", { name: "Låt oss prata om dina planer." }),
+  ).toBeInTheDocument();
+  expect(
+    screen.getByRole("heading", { name: "Skicka en förfrågan" }),
+  ).toBeInTheDocument();
+});
+
 test("shows company contact details on the contacts page and in the footer", () => {
   const { container } = render(
     <BrowserRouter>
@@ -280,10 +307,23 @@ test("shows company contact details on the contacts page and in the footer", () 
 
   fireEvent.click(container.querySelector(".nav-contact"));
 
-  expect(screen.getByRole("heading", { name: "Kontakt oss" })).toBeInTheDocument();
-  expect(container.querySelector(".contact-info")).toHaveTextContent(
-    "915934382",
+  expect(
+    screen.getByRole("heading", { name: "La oss snakke om planene dine." }),
+  ).toBeInTheDocument();
+  expect(container.querySelector(".contacts-main-grid")).toBeInTheDocument();
+  expect(container.querySelector(".email-form-grid")).toBeInTheDocument();
+  expect(screen.getByLabelText("Telefon (valgfritt)")).toHaveAttribute(
+    "type",
+    "tel",
   );
+  expect(
+    screen.getByLabelText("Eiendommens beliggenhet (valgfritt)"),
+  ).toBeInTheDocument();
+  expect(
+    screen.getByRole("heading", {
+      name: "Usikker på hvilken tjeneste du trenger?",
+    }),
+  ).toBeInTheDocument();
   const footer = screen.getByRole("contentinfo");
   expect(footer).toHaveTextContent("Organisasjonsnummer: 915934382");
   const addressLinks = screen.getAllByRole("link", { name: /Storgata 117/ });
@@ -314,17 +354,17 @@ test("shows company contact details on the contacts page and in the footer", () 
     "Be om et tilbud",
   );
 
-  fireEvent.change(screen.getByLabelText("Navn"), {
+  fireEvent.change(screen.getByLabelText("Navn *"), {
     target: { value: "Ola Nordmann" },
   });
-  fireEvent.change(screen.getByLabelText("E-post"), {
+  fireEvent.change(screen.getByLabelText("E-post *"), {
     target: { value: "ola@example.com" },
   });
-  fireEvent.change(screen.getByLabelText("Melding"), {
+  fireEvent.change(screen.getByLabelText("Melding *"), {
     target: { value: "Jeg ønsker mer informasjon." },
   });
   fireEvent.click(
-    screen.getByRole("button", { name: "Åpne e-postprogrammet" }),
+    screen.getByRole("button", { name: "Send forespørsel" }),
   );
 
   expect(screen.getByRole("alert")).toHaveTextContent(
