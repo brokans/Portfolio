@@ -18,12 +18,12 @@ const serviceItems = [
   {
     id: "planning",
     topic: "landscape-planning",
-    image: "/images/IMG-0329.jpg",
+    image: "/images/IMG-0328.jpg",
   },
   {
     id: "digitalization",
     topic: "digitalization",
-    image: "/images/IMG-0328.jpg",
+    image: "/images/IMG-0329.jpg",
   },
   { id: "sitePlans", topic: "terrain-section" },
   { id: "wastewater", topic: "sewage-systems" },
