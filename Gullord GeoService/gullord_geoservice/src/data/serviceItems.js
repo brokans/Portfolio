@@ -33,8 +33,11 @@ const serviceItems = [
     topic: "digitalization",
     image: "/images/IMG-0329.jpg",
   },
-  { id: "sitePlans", topic: "terrain-section" },
-  { id: "wastewater", topic: "sewage-systems" },
+  { id: "sitePlans", topic: "terrain-section", images: [
+      "/images/site_plan.jpg",
+      "/images/PROFIL_A.jpg",
+      "/images/PROFIL_B.jpg",   
+  ] },
 ];
 
 export default serviceItems;
