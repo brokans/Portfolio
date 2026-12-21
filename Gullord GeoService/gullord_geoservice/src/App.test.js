@@ -8,8 +8,50 @@ import i18n from "./i18n";
 
 jest.mock("react-slick", () => ({ children }) => children);
 
+const originalFetch = global.fetch;
+
 afterEach(async () => {
+  global.fetch = originalFetch;
   await i18n.changeLanguage("nb");
+});
+
+test("updates page metadata for navigation and language changes", async () => {
+  const description = document.createElement("meta");
+  description.name = "description";
+  document.head.appendChild(description);
+
+  const { container, unmount } = render(
+    <MemoryRouter initialEntries={["/services?utm_source=test"]}>
+      <App />
+    </MemoryRouter>,
+  );
+  expect(document.title).toBe(
+    "Oppmåling, avløp og arealplanlegging | Gullord GeoService",
+  );
+  expect(description.content).toContain("digitalisering av kart");
+  expect(document.querySelector('link[rel="canonical"]')).toHaveAttribute(
+    "href",
+    "https://gullordgeoservice.no/services",
+  );
+
+  fireEvent.click(container.querySelector(".nav-contact"));
+  expect(document.title).toBe("Kontakt oss i Lillehammer | Gullord GeoService");
+  expect(description.content).toContain("Kontakt Gullord GeoService");
+  expect(document.querySelector('link[rel="canonical"]')).toHaveAttribute(
+    "href",
+    "https://gullordgeoservice.no/contacts",
+  );
+
+  fireEvent.click(screen.getByRole("button", { name: /Velg språk/ }));
+  fireEvent.click(screen.getByRole("button", { name: "English" }));
+  expect(await screen.findByRole("heading", { name: "Send us an inquiry" })).toBeInTheDocument();
+  expect(document.documentElement.lang).toBe("en");
+  expect(document.title).toBe("Contact us in Lillehammer | Gullord GeoService");
+  expect(description.content).toContain("land surveying");
+  expect(document.querySelectorAll('link[rel="canonical"]')).toHaveLength(1);
+
+  unmount();
+  description.remove();
 });
 
 test("defaults to Norwegian and switches the site copy to Swedish", async () => {
@@ -356,20 +398,80 @@ test("shows company contact details on the contacts page and in the footer", () 
     "Be om et tilbud",
   );
 
+});
+
+function fillContactForm() {
   fireEvent.change(screen.getByLabelText("Navn *"), {
     target: { value: "Ola Nordmann" },
   });
   fireEvent.change(screen.getByLabelText("E-post *"), {
     target: { value: "ola@example.com" },
   });
+  fireEvent.change(screen.getByLabelText("Telefon (valgfritt)"), {
+    target: { value: "12345678" },
+  });
+  fireEvent.change(screen.getByLabelText("Eiendommens beliggenhet (valgfritt)"), {
+    target: { value: "Lillehammer" },
+  });
   fireEvent.change(screen.getByLabelText("Melding *"), {
     target: { value: "Jeg ønsker mer informasjon." },
   });
-  fireEvent.click(
-    screen.getByRole("button", { name: "Send forespørsel" }),
-  );
+}
 
-  expect(screen.getByRole("alert")).toHaveTextContent(
-    "Mottakerens e-postadresse er ikke lagt inn ennå",
+test("sends contact form to Formspree and resets it after success", async () => {
+  let resolveRequest;
+  global.fetch = jest.fn(
+    () => new Promise((resolve) => { resolveRequest = resolve; }),
   );
+  render(
+    <MemoryRouter initialEntries={["/contacts"]}>
+      <App />
+    </MemoryRouter>,
+  );
+  fillContactForm();
+  fireEvent.click(screen.getByRole("button", { name: "Send forespørsel" }));
+
+  const [url, options] = global.fetch.mock.calls[0];
+  expect(url).toBe("https://formspree.io/f/xdezwlle");
+  expect(options.method).toBe("POST");
+  expect(options.headers.Accept).toBe("application/json");
+  expect(Object.fromEntries(options.body.entries())).toEqual({
+    name: "Ola Nordmann",
+    email: "ola@example.com",
+    phone: "12345678",
+    location: "Lillehammer",
+    message: "Jeg ønsker mer informasjon.",
+  });
+  expect(screen.getByRole("button", { name: /Sender/ })).toBeDisabled();
+  expect(screen.getByLabelText("Navn *")).toBeDisabled();
+
+  resolveRequest({ ok: true });
+  expect(await screen.findByRole("status")).toHaveTextContent(
+    "Forespørselen er sendt. Takk!",
+  );
+  expect(screen.getByLabelText("Navn *")).toHaveValue("");
+  expect(screen.getByRole("button", { name: "Send forespørsel" })).toBeEnabled();
+});
+
+test.each([
+  ["server error", () => Promise.resolve({ ok: false })],
+  ["network error", () => Promise.reject(new Error("Network error"))],
+])("preserves contact form and shows an error on %s", async (_, response) => {
+  global.fetch = jest.fn(response);
+  render(
+    <MemoryRouter initialEntries={["/contacts"]}>
+      <App />
+    </MemoryRouter>,
+  );
+  fillContactForm();
+  fireEvent.click(screen.getByRole("button", { name: "Send forespørsel" }));
+
+  expect(await screen.findByRole("alert")).toHaveTextContent(
+    "Forespørselen kunne ikke sendes",
+  );
+  expect(screen.getByLabelText("Navn *")).toHaveValue("Ola Nordmann");
+  expect(screen.getByLabelText("Melding *")).toHaveValue(
+    "Jeg ønsker mer informasjon.",
+  );
+  expect(screen.getByRole("button", { name: "Send forespørsel" })).toBeEnabled();
 });

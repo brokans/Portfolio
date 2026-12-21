@@ -33,6 +33,14 @@ Your app is ready to be deployed!
 
 See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
+### Contact form
+
+The contact form submits directly to the configured Formspree form. Manage the recipient email address, spam filtering, and submission limits in the Formspree dashboard. Submissions are processed by Formspree.
+
+### Search visibility
+
+The sitemap and canonical URLs use `https://gullordgeoservice.no`. Page titles and descriptions are set by the React app for each route and language. After deployment, submit `/sitemap.xml` in Google Search Console.
+
 ### `npm run eject`
 
 **Note: this is a one-way operation. Once you `eject`, you can't go back!**

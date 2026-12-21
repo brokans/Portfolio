@@ -8,33 +8,39 @@ import "../styles/Contacts.css";
 function Contacts() {
   const { t } = useTranslation();
   const [emailStatus, setEmailStatus] = React.useState("");
+  const [isSending, setIsSending] = React.useState(false);
 
-  const handleEmailSubmit = (event) => {
+  const handleEmailSubmit = async (event) => {
     event.preventDefault();
 
-    if (!contactDetails.emailAddress) {
-      setEmailStatus(t("contacts.emailNotConfigured"));
+    if (isSending) {
       return;
     }
 
-    const formData = new FormData(event.currentTarget);
-    const name = formData.get("name");
-    const email = formData.get("email");
-    const phone = formData.get("phone");
-    const location = formData.get("location");
-    const message = formData.get("message");
-    const subject = encodeURIComponent(`${t("contacts.emailSubject")} - ${name}`);
-    const bodyLines = [
-      `${t("contacts.name")}: ${name}`,
-      `${t("contacts.email")}: ${email}`,
-      ...(phone ? [`${t("contacts.phone")}: ${phone}`] : []),
-      ...(location ? [`${t("contacts.propertyLocation")}: ${location}`] : []),
-      "",
-      message,
-    ];
-    const body = encodeURIComponent(bodyLines.join("\n"));
+    const form = event.currentTarget;
+    const formData = new FormData(form);
+    setEmailStatus("");
+    setIsSending(true);
 
-    window.location.href = `mailto:${contactDetails.emailAddress}?subject=${subject}&body=${body}`;
+    try {
+      const response = await fetch("https://formspree.io/f/xdezwlle", {
+        method: "POST",
+        body: formData,
+        headers: { Accept: "application/json" },
+      });
+
+      if (!response.ok) {
+        setEmailStatus("error");
+        return;
+      }
+
+      form.reset();
+      setEmailStatus("success");
+    } catch (error) {
+      setEmailStatus("error");
+    } finally {
+      setIsSending(false);
+    }
   };
 
   return (
@@ -147,6 +153,7 @@ function Contacts() {
                       type="text"
                       autoComplete="name"
                       placeholder={t("contacts.namePlaceholder")}
+                      disabled={isSending}
                       required
                     />
                   </label>
@@ -158,6 +165,7 @@ function Contacts() {
                       type="email"
                       autoComplete="email"
                       placeholder={t("contacts.emailPlaceholder")}
+                      disabled={isSending}
                       required
                     />
                   </label>
@@ -169,6 +177,7 @@ function Contacts() {
                       type="tel"
                       autoComplete="tel"
                       placeholder={t("contacts.phonePlaceholder")}
+                      disabled={isSending}
                     />
                   </label>
                   <label htmlFor="contact-location">
@@ -178,6 +187,7 @@ function Contacts() {
                       name="location"
                       type="text"
                       placeholder={t("contacts.locationPlaceholder")}
+                      disabled={isSending}
                     />
                   </label>
                 </div>
@@ -188,18 +198,26 @@ function Contacts() {
                     name="message"
                     rows="5"
                     placeholder={t("contacts.messagePlaceholder")}
+                    disabled={isSending}
                     required
                   />
                 </label>
                 <div className="email-form-submit">
                   <p>{t("contacts.privacyNote")}</p>
-                  <button type="submit">
-                    {t("contacts.sendEmail")}
+                  <button type="submit" disabled={isSending}>
+                    {t(isSending ? "contacts.sendingEmail" : "contacts.sendEmail")}
                     <span aria-hidden="true">↗</span>
                   </button>
                   {emailStatus && (
-                    <p className="email-form-status" role="alert">
-                      {emailStatus}
+                    <p
+                      className="email-form-status"
+                      role={emailStatus === "error" ? "alert" : "status"}
+                    >
+                      {t(
+                        emailStatus === "error"
+                          ? "contacts.emailError"
+                          : "contacts.emailSuccess",
+                      )}
                     </p>
                   )}
                 </div>

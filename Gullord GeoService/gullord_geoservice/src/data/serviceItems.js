@@ -1,11 +1,12 @@
 const serviceItems = [
-  { id: "septic", 
+  {
+    id: "septic",
     topic: "dispersed-wastewater",
-  images: [
-    "/images/site_digging.jpeg",
-    "/images/land_measure.jpeg",
-    "/images/water_test.jpeg",
-  ],
+    images: [
+      "/images/site_digging.jpeg",
+      "/images/land_measure.jpeg",
+      "/images/water_test.jpeg",
+    ],
   },
   {
     id: "landscaping",
@@ -33,11 +34,15 @@ const serviceItems = [
     topic: "digitalization",
     image: "/images/IMG-0329.jpg",
   },
-  { id: "sitePlans", topic: "terrain-section", images: [
+  {
+    id: "sitePlans",
+    topic: "terrain-section",
+    images: [
       "/images/site_plan.jpg",
       "/images/PROFIL_A.jpg",
-      "/images/PROFIL_B.jpg",   
-  ] },
+      "/images/PROFIL_B.jpg",
+    ],
+  },
 ];
 
 export default serviceItems;

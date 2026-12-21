@@ -9,7 +9,22 @@
     "closeMenu": "Stäng menyn"
   },
   "metadata": {
-    "description": "Gullord GeoService erbjuder utsättning och inmätning, plan- och situationsritningar, digitalisering av kartor, anläggning av utemiljöer och projektering av avloppsanläggningar."
+    "home": {
+      "title": "Mätning och avlopp i Lillehammer | Gullord GeoService",
+      "description": "Mätning, avloppsanläggningar, markplanering, digitala kartor, situationsplaner och utemiljöer i Lillehammer."
+    },
+    "services": {
+      "title": "Mätning, avlopp och markplanering | Gullord GeoService",
+      "description": "Se våra tjänster inom avloppsanläggningar, mätning, markplanering, kartdigitalisering, situationsplaner, terrängprofiler och utemiljöer."
+    },
+    "contacts": {
+      "title": "Kontakta oss i Lillehammer | Gullord GeoService",
+      "description": "Kontakta Gullord GeoService i Lillehammer om mätning, avloppsanläggningar, markplanering, kartor och utemiljöer."
+    },
+    "about": {
+      "title": "Om oss | Gullord GeoService i Lillehammer",
+      "description": "Lär känna Gullord GeoService i Lillehammer och vårt arbetssätt inom mätning, planering, kartor och utemiljöer."
+    }
   },
   "home": {
     "eyebrow": "Gullord GeoService · Lillehammer",
@@ -279,10 +294,11 @@
     "phonePlaceholder": "Ditt telefonnummer",
     "locationPlaceholder": "Adress eller fastighetsbeteckning",
     "messagePlaceholder": "Beskriv önskat arbete, nuläget och önskad tidsram.",
-    "privacyNote": "Lämna inte känsliga personuppgifter i meddelandet.",
+    "privacyNote": "Förfrågan skickas via Formspree. Lämna inte känsliga personuppgifter.",
     "sendEmail": "Skicka förfrågan",
-    "emailSubject": "Förfrågan från webbplatsen",
-    "emailNotConfigured": "Mottagarens e-postadress är inte konfigurerad ännu. Kontakta oss gärna per telefon så länge.",
+    "sendingEmail": "Skickar...",
+    "emailSuccess": "Förfrågan har skickats. Tack!",
+    "emailError": "Förfrågan kunde inte skickas. Försök igen eller kontakta oss per telefon.",
     "helpEyebrow": "02 / Hitta en utgångspunkt",
     "helpTitle": "Osäker på vilken tjänst du behöver?",
     "helpIntro": "Beskriv ditt mål i formuläret även om du inte vet exakt vilka tjänster som behövs. Du kan också läsa om våra tjänster först.",

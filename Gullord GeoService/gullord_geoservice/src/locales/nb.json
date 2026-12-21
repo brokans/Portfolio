@@ -9,7 +9,22 @@
     "closeMenu": "Lukk meny"
   },
   "metadata": {
-    "description": "Gullord GeoService tilbyr oppmåling, regulerings- og situasjonsplaner, digitalisering av kart, landskapsarbeid og prosjektering av avløpsanlegg."
+    "home": {
+      "title": "Oppmåling og avløpsanlegg i Lillehammer | Gullord GeoService",
+      "description": "Oppmåling, avløpsanlegg, arealplanlegging, digitale kart, situasjonsplaner og uteanlegg i Lillehammer. Kontakt Gullord GeoService."
+    },
+    "services": {
+      "title": "Oppmåling, avløp og arealplanlegging | Gullord GeoService",
+      "description": "Se våre tjenester innen avløpsanlegg, oppmåling, arealplanlegging, digitalisering av kart, situasjonsplaner, terrengprofiler og uteanlegg."
+    },
+    "contacts": {
+      "title": "Kontakt oss i Lillehammer | Gullord GeoService",
+      "description": "Kontakt Gullord GeoService i Lillehammer for hjelp med oppmåling, avløpsanlegg, arealplanlegging, kart og uteområder."
+    },
+    "about": {
+      "title": "Om oss | Gullord GeoService i Lillehammer",
+      "description": "Bli kjent med Gullord GeoService i Lillehammer og vår helhetlige tilnærming til oppmåling, planlegging, kart og uteanlegg."
+    }
   },
   "home": {
     "eyebrow": "Gullord GeoService · Lillehammer",
@@ -279,10 +294,11 @@
     "phonePlaceholder": "Telefonnummeret ditt",
     "locationPlaceholder": "Adresse eller gårds- og bruksnummer",
     "messagePlaceholder": "Beskriv ønsket arbeid, dagens situasjon og ønsket tidsramme.",
-    "privacyNote": "Ikke oppgi sensitive personopplysninger i meldingen.",
+    "privacyNote": "Forespørselen sendes via Formspree. Ikke oppgi sensitive personopplysninger.",
     "sendEmail": "Send forespørsel",
-    "emailSubject": "Henvendelse fra nettsiden",
-    "emailNotConfigured": "Mottakerens e-postadresse er ikke lagt inn ennå. Ta gjerne kontakt på telefon i mellomtiden.",
+    "sendingEmail": "Sender...",
+    "emailSuccess": "Forespørselen er sendt. Takk!",
+    "emailError": "Forespørselen kunne ikke sendes. Prøv igjen eller kontakt oss på telefon.",
     "helpEyebrow": "02 / Finn et utgangspunkt",
     "helpTitle": "Usikker på hvilken tjeneste du trenger?",
     "helpIntro": "Beskriv målet ditt i skjemaet selv om du ikke vet nøyaktig hvilke tjenester som trengs. Se gjerne gjennom tjenestene våre først.",

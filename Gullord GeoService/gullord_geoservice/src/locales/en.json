@@ -9,7 +9,22 @@
     "closeMenu": "Close menu"
   },
   "metadata": {
-    "description": "Gullord GeoService provides land surveying, zoning and site plans, map digitization, landscape works and wastewater system design."
+    "home": {
+      "title": "Land surveying and wastewater in Lillehammer | Gullord GeoService",
+      "description": "Land surveying, wastewater systems, land-use planning, digital maps, site plans and outdoor construction in Lillehammer."
+    },
+    "services": {
+      "title": "Surveying, wastewater and land-use planning | Gullord GeoService",
+      "description": "Explore our services: wastewater systems, land surveying, land-use planning, map digitization, site plans, terrain profiles and outdoor construction."
+    },
+    "contacts": {
+      "title": "Contact us in Lillehammer | Gullord GeoService",
+      "description": "Contact Gullord GeoService in Lillehammer about land surveying, wastewater systems, land-use planning, maps and outdoor spaces."
+    },
+    "about": {
+      "title": "About us | Gullord GeoService in Lillehammer",
+      "description": "Learn about Gullord GeoService in Lillehammer and our approach to surveying, planning, maps and outdoor construction."
+    }
   },
   "home": {
     "eyebrow": "Gullord GeoService · Lillehammer",
@@ -279,10 +294,11 @@
     "phonePlaceholder": "Your phone number",
     "locationPlaceholder": "Address or cadastral reference",
     "messagePlaceholder": "Describe the work you need, the current situation and your preferred timeframe.",
-    "privacyNote": "Please do not include sensitive personal information in your message.",
+    "privacyNote": "Your inquiry is sent through Formspree. Please do not include sensitive personal information.",
     "sendEmail": "Send inquiry",
-    "emailSubject": "Website inquiry",
-    "emailNotConfigured": "The recipient email address has not been set up yet. Please contact us by phone in the meantime.",
+    "sendingEmail": "Sending...",
+    "emailSuccess": "Your inquiry has been sent. Thank you!",
+    "emailError": "Your inquiry could not be sent. Please try again or contact us by phone.",
     "helpEyebrow": "02 / Find a starting point",
     "helpTitle": "Not sure which service you need?",
     "helpIntro": "Describe your goal in the form, even if you are not sure exactly which services you need. You can also browse our services first.",
