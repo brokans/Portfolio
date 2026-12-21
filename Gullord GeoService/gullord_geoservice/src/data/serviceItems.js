@@ -1,4 +1,12 @@
 const serviceItems = [
+  { id: "septic", 
+    topic: "dispersed-wastewater",
+  images: [
+    "/images/site_digging.jpeg",
+    "/images/land_measure.jpeg",
+    "/images/water_test.jpeg",
+  ],
+  },
   {
     id: "landscaping",
     topic: "garden-design",

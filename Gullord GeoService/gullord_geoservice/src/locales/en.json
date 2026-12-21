@@ -58,6 +58,47 @@
     "whenToContact": "When to contact us",
     "outcome": "Deliverable",
     "items": {
+      "septic": {
+        "category": "Wastewater in dispersed housing",
+        "title": "Wastewater Systems for Dispersed Housing",
+        "intro": "We help you from ground investigations and choosing a wastewater solution to applications and system design for properties without municipal sewerage.",
+        "whenToContact": "When the property is not connected to the municipal sewer network and you are building new or upgrading the wastewater solution.",
+        "tasks": [
+          {
+            "title": "Ground investigations",
+            "description": "We map the ground conditions on the property as a basis for choosing a solution."
+          },
+          {
+            "title": "Neutral expert",
+            "description": "We act as a neutral expert in cases that require an independent professional assessment."
+          },
+          {
+            "title": "Design",
+            "description": "We design the wastewater system and prepare the required drawings and descriptions."
+          },
+          {
+            "title": "Discharge permit application",
+            "description": "We prepare and submit the application for a discharge permit."
+          },
+          {
+            "title": "Building application",
+            "description": "We prepare the building application for the wastewater system."
+          },
+          {
+            "title": "Soil samples – grain size analysis",
+            "description": "We take soil samples and determine the grain size distribution to assess the soil's suitability."
+          },
+          {
+            "title": "Infiltration tests",
+            "description": "We carry out infiltration tests to assess the ground's capacity to receive wastewater."
+          },
+          {
+            "title": "Choice of wastewater solution",
+            "description": "We recommend a wastewater solution that suits the property's ground conditions and needs."
+          }
+        ],
+        "result": "A wastewater system suited to the property's ground conditions, with the required documentation and applications as agreed."
+      },
       "landscaping": {
         "category": "A finished outdoor space",
         "title": "Landscape Construction",
@@ -191,8 +232,8 @@
         "whenToContact": "When a building project needs a new or upgraded solution for handling wastewater.",
         "tasks": [
           {
-            "title": "Internal and external drainage",
-            "description": "We connect the building's drainage with the pipe system on the property."
+            "title": "External drainage",
+            "description": "We plan the drainage outside the building and connect it to the pipe system on the property."
           },
           {
             "title": "On-site wastewater solutions",

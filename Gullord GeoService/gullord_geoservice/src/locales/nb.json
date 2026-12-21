@@ -58,6 +58,47 @@
     "whenToContact": "Når bør du kontakte oss?",
     "outcome": "Leveranse",
     "items": {
+      "septic": {
+        "category": "Avløp i spredt bebyggelse",
+        "title": "Avløpsanlegg i spredt bebyggelse",
+        "intro": "Vi hjelper deg fra grunnundersøkelser og valg av avløpsløsning til søknader og prosjektering av avløpsanlegg for eiendommer uten kommunalt avløp.",
+        "whenToContact": "Når eiendommen ikke er tilknyttet kommunalt avløpsnett, og du skal bygge nytt eller oppgradere avløpsløsningen.",
+        "tasks": [
+          {
+            "title": "Grunnundersøkelser",
+            "description": "Vi kartlegger grunnforholdene på eiendommen som grunnlag for valg av løsning."
+          },
+          {
+            "title": "Nøytral fagkyndig",
+            "description": "Vi bistår som nøytral fagkyndig i saker som krever uavhengig faglig vurdering."
+          },
+          {
+            "title": "Prosjekterende",
+            "description": "Vi prosjekterer avløpsanlegget og utarbeider nødvendige tegninger og beskrivelser."
+          },
+          {
+            "title": "Søknad om utslippstillatelse",
+            "description": "Vi utarbeider og sender søknad om utslippstillatelse."
+          },
+          {
+            "title": "Byggesøknad",
+            "description": "Vi utarbeider byggesøknad for avløpsanlegget."
+          },
+          {
+            "title": "Jordprøver – kornfordelingsanalyse",
+            "description": "Vi tar jordprøver og bestemmer kornfordelingen for å vurdere jordens egnethet."
+          },
+          {
+            "title": "Infiltrasjonstester",
+            "description": "Vi utfører infiltrasjonstester for å vurdere grunnens evne til å ta imot avløpsvann."
+          },
+          {
+            "title": "Valg av avløpsløsning",
+            "description": "Vi anbefaler en avløpsløsning som passer eiendommens grunnforhold og behov."
+          }
+        ],
+        "result": "Et avløpsanlegg tilpasset eiendommens grunnforhold, med nødvendig dokumentasjon og søknader i avtalt omfang."
+      },
       "landscaping": {
         "category": "Ferdig uteområde",
         "title": "Uteanlegg",
@@ -191,8 +232,8 @@
         "whenToContact": "Når et byggeprosjekt trenger en ny eller oppgradert løsning for håndtering av avløpsvann.",
         "tasks": [
           {
-            "title": "Innvendig og utvendig avløp",
-            "description": "Vi samordner bygningens avløp med rørsystemet på tomten."
+            "title": "Utvendig avløp",
+            "description": "Vi planlegger avløpet utenfor bygningen og kobler det til rørsystemet på tomten."
           },
           {
             "title": "Lokale avløpsløsninger",

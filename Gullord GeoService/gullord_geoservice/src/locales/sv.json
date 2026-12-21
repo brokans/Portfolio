@@ -58,6 +58,47 @@
     "whenToContact": "När ska du kontakta oss?",
     "outcome": "Leverans",
     "items": {
+      "septic": {
+        "category": "Avlopp i glesbebyggelse",
+        "title": "Avloppsanläggningar i glesbebyggelse",
+        "intro": "Vi hjälper dig från markundersökningar och val av avloppslösning till ansökningar och projektering av avloppsanläggningar för fastigheter utan kommunalt avlopp.",
+        "whenToContact": "När fastigheten inte är ansluten till det kommunala avloppsnätet och du ska bygga nytt eller uppgradera avloppslösningen.",
+        "tasks": [
+          {
+            "title": "Markundersökningar",
+            "description": "Vi kartlägger markförhållandena på fastigheten som underlag för valet av lösning."
+          },
+          {
+            "title": "Neutral sakkunnig",
+            "description": "Vi medverkar som neutral sakkunnig i ärenden som kräver en oberoende fackmässig bedömning."
+          },
+          {
+            "title": "Projektör",
+            "description": "Vi projekterar avloppsanläggningen och tar fram nödvändiga ritningar och beskrivningar."
+          },
+          {
+            "title": "Ansökan om utsläppstillstånd",
+            "description": "Vi upprättar och skickar in ansökan om utsläppstillstånd."
+          },
+          {
+            "title": "Byggansökan",
+            "description": "Vi upprättar byggansökan för avloppsanläggningen."
+          },
+          {
+            "title": "Jordprover – kornfördelningsanalys",
+            "description": "Vi tar jordprover och bestämmer kornfördelningen för att bedöma jordens lämplighet."
+          },
+          {
+            "title": "Infiltrationstester",
+            "description": "Vi utför infiltrationstester för att bedöma markens förmåga att ta emot avloppsvatten."
+          },
+          {
+            "title": "Val av avloppslösning",
+            "description": "Vi rekommenderar en avloppslösning som passar fastighetens markförhållanden och behov."
+          }
+        ],
+        "result": "En avloppsanläggning anpassad till fastighetens markförhållanden, med nödvändig dokumentation och ansökningar i överenskommen omfattning."
+      },
       "landscaping": {
         "category": "En färdig utemiljö",
         "title": "Anläggning av utemiljöer",
@@ -191,8 +232,8 @@
         "whenToContact": "När ett byggprojekt behöver en ny eller uppgraderad lösning för hantering av avloppsvatten.",
         "tasks": [
           {
-            "title": "Inre och yttre avlopp",
-            "description": "Vi samordnar byggnadens avlopp med ledningssystemet på tomten."
+            "title": "Yttre avlopp",
+            "description": "Vi planerar avloppet utanför byggnaden och kopplar det till ledningssystemet på tomten."
           },
           {
             "title": "Lokala avloppslösningar",

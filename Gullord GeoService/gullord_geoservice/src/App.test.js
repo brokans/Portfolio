@@ -1,11 +1,12 @@
-jest.mock("react-slick", () => ({ children }) => children);
-
+/* eslint-disable testing-library/no-container, testing-library/no-node-access */
 import React from "react";
 import { fireEvent, render, screen } from "@testing-library/react";
 import "@testing-library/jest-dom";
 import { BrowserRouter, MemoryRouter } from "react-router-dom";
 import App from "./App";
 import i18n from "./i18n";
+
+jest.mock("react-slick", () => ({ children }) => children);
 
 afterEach(async () => {
   await i18n.changeLanguage("nb");
@@ -30,7 +31,7 @@ test("defaults to Norwegian and switches the site copy to Swedish", async () => 
       name: "Fra tomt til ferdig løsning – med ett team",
     }),
   ).toBeInTheDocument();
-  expect(container.querySelectorAll(".home-service-card")).toHaveLength(6);
+  expect(container.querySelectorAll(".home-service-card")).toHaveLength(7);
   expect(
     screen.getByRole("heading", {
       name: "En tydelig plan fra første samtale",
@@ -95,7 +96,7 @@ test("renders exactly one footer on every page", () => {
   }
 });
 
-test("shows all six updated services on the homepage and services page", () => {
+test("shows all seven services on the homepage and services page", () => {
   const { container } = render(
     <BrowserRouter>
       <App />
@@ -103,6 +104,7 @@ test("shows all six updated services on the homepage and services page", () => {
   );
 
   const expectedServices = [
+    "Avløpsanlegg i spredt bebyggelse",
     "Uteanlegg",
     "Oppmåling",
     "Arealplanlegging",
@@ -117,12 +119,12 @@ test("shows all six updated services on the homepage and services page", () => {
 
   fireEvent.click(screen.getByRole("link", { name: "Tjenester" }));
 
-  expect(container.querySelectorAll(".service")).toHaveLength(6);
-  expect(container.querySelectorAll(".service-media")).toHaveLength(6);
+  expect(container.querySelectorAll(".service")).toHaveLength(7);
+  expect(container.querySelectorAll(".service-media")).toHaveLength(7);
   expect(container.querySelectorAll(".service-media-placeholder")).toHaveLength(
-    2,
+    3,
   );
-  expect(screen.getAllByText("Dette gjør vi")).toHaveLength(6);
+  expect(screen.getAllByText("Dette gjør vi")).toHaveLength(7);
   expect(
     screen.getByRole("heading", { name: "Geodetisk grunnlagskart" }),
   ).toBeInTheDocument();
@@ -154,7 +156,7 @@ test("translates the expanded service list into English and Swedish", async () =
   expect(
     screen.getByRole("link", { name: "Contacts" }),
   ).toHaveAttribute("href", "/contacts");
-  expect(screen.getAllByText("What we do")).toHaveLength(6);
+  expect(screen.getAllByText("What we do")).toHaveLength(7);
 
   fireEvent.click(
     screen.getByRole("button", { name: /Choose language: English/ }),
@@ -168,7 +170,7 @@ test("translates the expanded service list into English and Swedish", async () =
   expect(
     screen.getByRole("heading", { name: "Avloppssystem" }),
   ).toBeInTheDocument();
-  expect(screen.getAllByText("Det här gör vi")).toHaveLength(6);
+  expect(screen.getAllByText("Det här gör vi")).toHaveLength(7);
 });
 
 test("marks the current navigation page as active", () => {
