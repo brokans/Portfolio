@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import ArrowUpRight from "./ArrowUpRight";
 import contactDetails from "../contactDetails";
 import "../styles/Footer.css";
 
@@ -17,7 +18,7 @@ function Footer() {
             <p className="footer-intro">{t("home.contactIntro")}</p>
             <Link className="footer-cta-button" to="/contacts">
               {t("home.contactCta")}
-              <span aria-hidden="true">↗</span>
+              <ArrowUpRight />
             </Link>
           </div>
 

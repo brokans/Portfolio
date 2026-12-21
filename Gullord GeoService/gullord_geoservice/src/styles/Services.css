@@ -107,7 +107,7 @@
 }
 
 .service-contact-link::after {
-  content: "↗";
+  content: "\2197\FE0E";
 }
 
 .service-contact-link:hover,

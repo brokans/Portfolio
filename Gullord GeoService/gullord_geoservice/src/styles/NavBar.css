@@ -200,22 +200,26 @@
 
   .ahref {
     width: 100%;
+    justify-content: center;
     padding: 12px 0;
   }
 
   .ahref::before {
     top: 3px;
     right: auto;
+    left: calc(50% - 13px);
     width: 26px;
   }
 
   .language-switcher {
+    align-self: center;
     margin-top: 12px;
   }
 
   .language-options {
     right: auto;
-    left: 0;
+    left: 50%;
+    transform: translateX(-50%);
   }
 
   .burger-bar.open:nth-child(1) {

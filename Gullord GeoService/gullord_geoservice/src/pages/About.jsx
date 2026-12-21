@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import ArrowUpRight from "../components/ArrowUpRight";
 import Footer from "../components/Footer";
 import "../styles/About.css";
 
@@ -34,7 +35,7 @@ function About() {
             )}
             <Link className="about-services-link" to="/services">
               {t("home.cta")}
-              <span aria-hidden="true">↗</span>
+              <ArrowUpRight />
             </Link>
           </div>
         </div>

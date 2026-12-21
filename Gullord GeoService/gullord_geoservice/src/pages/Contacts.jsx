@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Footer from "../components/Footer";
+import ArrowUpRight from "../components/ArrowUpRight";
 import contactDetails from "../contactDetails";
 import "../styles/Contacts.css";
 
@@ -206,7 +207,7 @@ function Contacts() {
                   <p>{t("contacts.privacyNote")}</p>
                   <button type="submit" disabled={isSending}>
                     {t(isSending ? "contacts.sendingEmail" : "contacts.sendEmail")}
-                    <span aria-hidden="true">↗</span>
+                    <ArrowUpRight />
                   </button>
                   {emailStatus && (
                     <p
@@ -237,7 +238,7 @@ function Contacts() {
             </div>
             <Link className="contacts-help-link" to="/services">
               {t("contacts.helpLink")}
-              <span aria-hidden="true">↗</span>
+              <ArrowUpRight />
             </Link>
           </div>
         </section>

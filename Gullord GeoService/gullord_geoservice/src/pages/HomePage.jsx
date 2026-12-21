@@ -12,7 +12,16 @@ function HomePage() {
   return (
     <div className="homepage_container">
       <header className="home-hero">
-        <img className="home-hero-image" src="/images/Norway_construction.jpg" alt="" />
+        <img
+          className="home-hero-image"
+          src="/images/Norway_construction-hero.jpg"
+          alt=""
+          width="1920"
+          height="1440"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
+        />
         <div className="home-shell home-hero-layout">
           <div className="home-hero-content">
             <p className="home-eyebrow">{t("home.eyebrow")}</p>

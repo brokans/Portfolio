@@ -49,7 +49,16 @@ function Services() {
   return (
     <div className="services_container">
       <div className="main-img-container compact-hero">
-        <img className="main-img" src="/images/Norway_lake.jpg" alt="" />
+        <img
+          className="main-img"
+          src="/images/Norway_lake-hero.jpg"
+          alt=""
+          width="1920"
+          height="1440"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
+        />
       </div>
       <div className="intro-text">
         <h1>{t("services.title")}</h1>
@@ -81,6 +90,8 @@ function Services() {
                           <div key={image}>
                             <img
                               src={image}
+                              loading="lazy"
+                              decoding="async"
                               alt={t(`services.items.${service.id}.imageAlt`, {
                                 number: imageIndex + 1,
                               })}
@@ -91,7 +102,12 @@ function Services() {
                     </div>
                   ) : service.image ? (
                     <div className="service-media">
-                      <img src={service.image} alt={content.title} />
+                      <img
+                        src={service.image}
+                        alt={content.title}
+                        loading="lazy"
+                        decoding="async"
+                      />
                     </div>
                   ) : (
                     <div

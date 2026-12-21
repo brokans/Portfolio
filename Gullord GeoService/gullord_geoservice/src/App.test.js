@@ -54,6 +54,32 @@ test("updates page metadata for navigation and language changes", async () => {
   description.remove();
 });
 
+test("prioritizes optimized hero images and lazy-loads service images", () => {
+  const home = render(
+    <MemoryRouter initialEntries={["/"]}>
+      <App />
+    </MemoryRouter>,
+  );
+  const homeHero = home.container.querySelector(".home-hero-image");
+  expect(homeHero).toHaveAttribute("src", "/images/Norway_construction-hero.jpg");
+  expect(homeHero).toHaveAttribute("loading", "eager");
+  expect(homeHero).toHaveAttribute("fetchpriority", "high");
+  home.unmount();
+
+  const services = render(
+    <MemoryRouter initialEntries={["/services"]}>
+      <App />
+    </MemoryRouter>,
+  );
+  const servicesHero = services.container.querySelector(".compact-hero .main-img");
+  expect(servicesHero).toHaveAttribute("src", "/images/Norway_lake-hero.jpg");
+  expect(servicesHero).toHaveAttribute("loading", "eager");
+  expect(servicesHero).toHaveAttribute("fetchpriority", "high");
+  services.container.querySelectorAll(".service-media img").forEach((image) => {
+    expect(image).toHaveAttribute("loading", "lazy");
+  });
+});
+
 test("defaults to Norwegian and switches the site copy to Swedish", async () => {
   await i18n.changeLanguage("nb");
 
@@ -65,7 +91,15 @@ test("defaults to Norwegian and switches the site copy to Swedish", async () => 
 
   expect(container.querySelector(".home-hero-image")).toHaveAttribute(
     "src",
-    "/images/Norway_construction.jpg",
+    "/images/Norway_construction-hero.jpg",
+  );
+  expect(container.querySelector(".home-hero-image")).toHaveAttribute(
+    "fetchpriority",
+    "high",
+  );
+  expect(container.querySelector(".home-hero-image")).toHaveAttribute(
+    "loading",
+    "eager",
   );
   const languageButton = screen.getByRole("button", { name: /Velg språk/ });
   expect(
@@ -249,7 +283,14 @@ test("uses a compact services hero and the updated contact and About layouts", (
   );
 
   fireEvent.click(screen.getByRole("link", { name: "Tjenester" }));
-  expect(container.querySelector(".compact-hero .main-img")).toBeInTheDocument();
+  const servicesHero = container.querySelector(".compact-hero .main-img");
+  expect(servicesHero).toHaveAttribute("src", "/images/Norway_lake-hero.jpg");
+  expect(servicesHero).toHaveAttribute("fetchpriority", "high");
+  expect(servicesHero).toHaveAttribute("loading", "eager");
+  expect(container.querySelector(".service-media img")).toHaveAttribute(
+    "loading",
+    "lazy",
+  );
 
   fireEvent.click(screen.getByRole("link", { name: "Om oss" }));
   expect(container.querySelector(".about-hero-image")).toHaveAttribute(
@@ -429,7 +470,12 @@ test("sends contact form to Formspree and resets it after success", async () => 
     </MemoryRouter>,
   );
   fillContactForm();
-  fireEvent.click(screen.getByRole("button", { name: "Send forespørsel" }));
+  const submitButton = screen.getByRole("button", { name: "Send forespørsel" });
+  expect(submitButton.querySelector("svg")).toHaveAttribute(
+    "aria-hidden",
+    "true",
+  );
+  fireEvent.click(submitButton);
 
   const [url, options] = global.fetch.mock.calls[0];
   expect(url).toBe("https://formspree.io/f/xdezwlle");
