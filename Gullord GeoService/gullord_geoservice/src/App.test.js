@@ -53,7 +53,6 @@ test("updates page metadata for navigation and language changes", async () => {
   unmount();
   description.remove();
 });
-
 test("prioritizes optimized hero images and lazy-loads service images", () => {
   const home = render(
     <MemoryRouter initialEntries={["/"]}>
@@ -135,13 +134,16 @@ test("defaults to Norwegian and switches the site copy to Swedish", async () => 
   expect(screen.getByRole("contentinfo")).toHaveTextContent(
     `© ${new Date().getFullYear()} Gullord GeoService`,
   );
-  expect(languageButton).toHaveTextContent("🇳🇴");
+  expect(languageButton.querySelector("img")).toHaveAttribute(
+    "src",
+    "/images/flags/norway.svg",
+  );
   expect(document.documentElement.lang).toBe("nb");
 
   fireEvent.click(languageButton);
-  expect(screen.getByRole("button", { name: "English" })).toHaveTextContent(
-    "🇬🇧",
-  );
+  expect(
+    screen.getByRole("button", { name: "English" }).querySelector("img"),
+  ).toHaveAttribute("src", "/images/flags/united-kingdom.svg");
   fireEvent.click(screen.getByRole("button", { name: "Svenska" }));
 
   expect(
@@ -166,10 +168,63 @@ test("renders exactly one footer on every page", () => {
         <App />
       </MemoryRouter>,
     );
-
     expect(screen.getAllByRole("contentinfo")).toHaveLength(1);
     unmount();
   }
+});
+
+test("footer contact button scrolls the new page to the top", () => {
+  const scrollTo = jest
+    .spyOn(window, "scrollTo")
+    .mockImplementation(() => {});
+  jest.useFakeTimers();
+
+  const { container } = render(
+    <MemoryRouter initialEntries={["/"]}>
+      <App />
+    </MemoryRouter>,
+  );
+
+  scrollTo.mockClear();
+  fireEvent.click(container.querySelector(".footer-cta-button"));
+  jest.runOnlyPendingTimers();
+
+  expect(scrollTo).toHaveBeenCalledWith({
+    top: 0,
+    left: 0,
+    behavior: "auto",
+  });
+
+  scrollTo.mockRestore();
+  jest.useRealTimers();
+});
+
+test("service links scroll to the selected service section", () => {
+  const scrollTo = jest
+    .spyOn(window, "scrollTo")
+    .mockImplementation(() => {});
+  jest.useFakeTimers();
+
+  render(
+    <MemoryRouter initialEntries={["/services?topic=land-surveying"]}>
+      <App />
+    </MemoryRouter>,
+  );
+
+  const element = document.getElementById("land-surveying");
+  element.scrollIntoView = jest.fn();
+
+  jest.runOnlyPendingTimers();
+
+  expect(element.scrollIntoView).toHaveBeenCalledWith({
+    behavior: "auto",
+    block: "start",
+  });
+  expect(scrollTo).not.toHaveBeenCalled();
+
+  delete element.scrollIntoView;
+  scrollTo.mockRestore();
+  jest.useRealTimers();
 });
 
 test("shows all seven services on the homepage and services page", () => {

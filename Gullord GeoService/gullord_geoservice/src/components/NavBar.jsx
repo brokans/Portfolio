@@ -8,9 +8,9 @@ function NavBar() {
   const [isLanguageOpen, setIsLanguageOpen] = useState(false);
   const { t, i18n } = useTranslation();
   const languages = [
-    { code: "nb", label: "Norsk", flag: "🇳🇴" },
-    { code: "en", label: "English", flag: "🇬🇧" },
-    { code: "sv", label: "Svenska", flag: "🇸🇪" },
+    { code: "nb", label: "Norsk", flag: "/images/flags/norway.svg" },
+    { code: "en", label: "English", flag: "/images/flags/united-kingdom.svg" },
+    { code: "sv", label: "Svenska", flag: "/images/flags/sweden.svg" },
   ];
   const selectedLanguage =
     languages.find(({ code }) => code === i18n.resolvedLanguage) || languages[0];
@@ -84,7 +84,12 @@ function NavBar() {
               aria-controls="language-options"
               title={selectedLanguage.label}
             >
-              <span aria-hidden="true">{selectedLanguage.flag}</span>
+              <img
+                className="language-flag"
+                src={selectedLanguage.flag}
+                alt=""
+                aria-hidden="true"
+              />
             </button>
             <div
               className="language-options"
@@ -102,7 +107,12 @@ function NavBar() {
                   }}
                   aria-pressed={i18n.resolvedLanguage === code}
                 >
-                  <span aria-hidden="true">{flag}</span>
+                  <img
+                    className="language-flag"
+                    src={flag}
+                    alt=""
+                    aria-hidden="true"
+                  />
                   <span>{label}</span>
                 </button>
               ))}

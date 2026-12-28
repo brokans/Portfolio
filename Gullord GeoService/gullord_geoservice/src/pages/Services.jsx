@@ -1,5 +1,5 @@
-import React, { useEffect } from "react";
-import { Link, useLocation } from "react-router-dom";
+import React from "react";
+import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Slider from "react-slick";
 import Footer from "../components/Footer";
@@ -21,10 +21,7 @@ function SliderArrow({ className, onClick, style, label }) {
 }
 
 function Services() {
-  const location = useLocation();
   const { t } = useTranslation();
-  const queryParams = new URLSearchParams(location.search);
-  const topic = queryParams.get("topic");
   const carouselSettings = {
     dots: true,
     infinite: true,
@@ -36,15 +33,6 @@ function Services() {
     prevArrow: <SliderArrow label={t("services.previousImage")} />,
     nextArrow: <SliderArrow label={t("services.nextImage")} />,
   };
-
-  useEffect(() => {
-    if (topic) {
-      const element = document.getElementById(topic);
-      if (element) {
-        element.scrollIntoView({ behavior: "smooth" });
-      }
-    }
-  }, [topic]);
 
   return (
     <div className="services_container">

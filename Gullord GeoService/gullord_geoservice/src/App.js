@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./styles/global.css";
 import "./styles/hero.css";
-import { Link, Navigate, Route, Routes, useLocation } from "react-router-dom";
+import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import HomePage from './pages/HomePage';
 import Services from "./pages/Services";
 import NavBar from "./components/NavBar";
@@ -18,9 +18,44 @@ const seoPages = {
 
 function App() {
   const { t, i18n } = useTranslation();
-  const { pathname } = useLocation();
+  const { pathname, search } = useLocation();
   const path = pathname.toLowerCase().replace(/\/+$/, "") || "/";
   const page = seoPages[path];
+  const queryParams = new URLSearchParams(search);
+  const topic = queryParams.get("topic");
+
+  useEffect(() => {
+    if ("scrollRestoration" in window.history) {
+      window.history.scrollRestoration = "manual";
+    }
+
+    let attempts = 0;
+    let timeout;
+
+    const positionPage = () => {
+      attempts += 1;
+
+      if (path === "/services" && topic) {
+        const element = document.getElementById(topic);
+        if (element) {
+          element.scrollIntoView({ behavior: "auto", block: "start" });
+          return;
+        }
+
+        if (attempts < 5) {
+          timeout = window.setTimeout(positionPage, 50);
+        } else {
+          window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+        }
+        return;
+      }
+
+      window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+    };
+
+    timeout = window.setTimeout(positionPage, 0);
+    return () => window.clearTimeout(timeout);
+  }, [pathname, search, topic, path]);
 
   useEffect(() => {
     document.documentElement.lang = i18n.resolvedLanguage || "nb";
@@ -41,11 +76,6 @@ function App() {
   return (
     <div className="App">
       <NavBar />
-
-      <Link to="/"></Link>
-      <Link to="services"></Link>
-      <Link to="contacts"></Link>
-      <Link to="about"></Link>      
 
       <Routes>
         <Route path="/" element={<HomePage />} />

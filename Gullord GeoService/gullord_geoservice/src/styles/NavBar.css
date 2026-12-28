@@ -120,6 +120,14 @@
   background: #fff;
 }
 
+.language-flag {
+  display: block;
+  width: 28px;
+  height: 20px;
+  object-fit: cover;
+  box-shadow: 0 0 0 1px rgb(29 60 48 / 12%);
+}
+
 .language-options {
   position: absolute;
   top: calc(100% + 8px);
